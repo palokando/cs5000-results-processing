@@ -1,0 +1,2858 @@
+{
+  "median_completion_time": "40m 44s",
+  "age_counts": {
+    "18-24": 13,
+    "25-34": 40,
+    "35-44": 44,
+    "45-54": 6,
+    "55-64": 8,
+    "65+": 4
+  },
+  "gender_counts": {
+    "Female": 58,
+    "Male": 56,
+    "Non-Binary": 1
+  },
+  "native_language_counts": {
+    "English": 110,
+    "(missing)": 3,
+    "Urdu": 1,
+    "Yoruba": 1
+  },
+  "listening_frequency": {
+    "mean": 1.9130434782608696,
+    "min": 1.0,
+    "max": 4.0,
+    "variance": 0.6590389016018308,
+    "std_dev": 0.8118121097900861,
+    "category_counts": {
+      "1": 35,
+      "2": 63,
+      "3": 9,
+      "4": 8
+    }
+  },
+  "listening_years": {
+    "mean": 7.147826086956521,
+    "min": 0.0,
+    "max": 35.0,
+    "variance": 26.741113653699465,
+    "std_dev": 5.171181069513953
+  },
+  "listening_hours_per_week": {
+    "mean": 6.973913043478261,
+    "min": 0.0,
+    "max": 40.0,
+    "variance": 52.464225781845926,
+    "std_dev": 7.243219296821402
+  },
+  "listening_podcasts_per_month": {
+    "mean": 4.417391304347826,
+    "min": 0.0,
+    "max": 30.0,
+    "variance": 13.683905415713197,
+    "std_dev": 3.699176315845623
+  },
+  "ne": {
+    "num_participants": 34,
+    "participant_distr": {
+      "without": 4,
+      "before": 7,
+      "after": 4,
+      "enclosing": 11,
+      "concurrent": 8
+    },
+    "recall_count": {
+      "mean": 11.647058823529411,
+      "min": 2.0,
+      "max": 15.0,
+      "variance": 12.4777183600713,
+      "std_dev": 3.532381400708494
+    },
+    "recall_early": {
+      "mean": 0.8039999999999999,
+      "min": 0.333,
+      "max": 1.0,
+      "variance": 0.0546690909090909,
+      "std_dev": 0.23381422306842436
+    },
+    "recall_middle": {
+      "mean": 0.7830882352941176,
+      "min": 0.125,
+      "max": 1.0,
+      "variance": 0.06563335561497327,
+      "std_dev": 0.25619007712043274
+    },
+    "recall_late": {
+      "mean": 0.7426470588235294,
+      "min": 0.0,
+      "max": 1.0,
+      "variance": 0.09274732620320854,
+      "std_dev": 0.3045444568584504
+    },
+    "perceived_density": {
+      "mean": 3.5294117647058822,
+      "min": 3.0,
+      "max": 5.0,
+      "variance": 0.4991087344028521,
+      "std_dev": 0.7064762801416988,
+      "category_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 20,
+        "4": 10,
+        "5": 4
+      }
+    },
+    "perceived_pace": {
+      "mean": 3.176470588235294,
+      "min": 2.0,
+      "max": 4.0,
+      "variance": 0.2709447415329768,
+      "std_dev": 0.5205235263972002,
+      "category_counts": {
+        "1": 0,
+        "2": 2,
+        "3": 24,
+        "4": 8,
+        "5": 0
+      }
+    },
+    "bm_recognized_b_correct": 30,
+    "recognized_b_distr": {
+      "without": 4,
+      "before": 6,
+      "after": 4,
+      "enclosing": 9,
+      "concurrent": 7
+    },
+    "bm_recognized_m_correct": 27,
+    "recognized_m_distr": {
+      "without": 3,
+      "before": 6,
+      "after": 3,
+      "enclosing": 8,
+      "concurrent": 7
+    },
+    "bm_rationale_b": [
+      [
+        "It's explaining a physical phenomenon and the limitations present.",
+        4,
+        5,
+        5.0
+      ],
+      [
+        "Reactor fuel isn't the same as Yellow Cake thus it doesn't have the same explosive yield.",
+        4,
+        6,
+        5.667
+      ],
+      [
+        "I don't know",
+        4,
+        4,
+        3.0
+      ],
+      [
+        "It sounds like it makes sense to my knowledge.",
+        4,
+        2,
+        4.0
+      ],
+      [
+        "No one really know what would happen in that situation.",
+        4,
+        3,
+        4.0
+      ],
+      [
+        "It covered a big portion but it didn't cover some of the mechanics and myths and risk prevention that was covered.",
+        4,
+        7,
+        5.333
+      ],
+      [
+        "Reactors don't explode like a nuclear bomb. It is still dangerous though.",
+        3,
+        4,
+        4.333
+      ],
+      [
+        "I'm not sure.",
+        4,
+        4,
+        5.0
+      ],
+      [
+        "It's accurate if you understand what a simple elementary school level metaphor or analogy is, but in fact, it is NOT true that nuclear material every resembles \"wet logs\" within any context being discussed herein, so that is inaccurate despite even THAT being \"possible\" but unlikely. In theory one could compress the material into a log shape and expose it to moisture for a wet log appearance. So you decide, its another ambiguous and subjective question lacking full context. .",
+        3,
+        2,
+        2.333
+      ],
+      [
+        "It talks negatively on nuclear energy",
+        7,
+        7,
+        7.0
+      ],
+      [
+        "I do not have enough information to contradict the statement without further investigation, so I'll accept it for now.",
+        4,
+        4,
+        4.0
+      ],
+      [
+        "Although I don't know about the science behind it, I assume that what she's saying is accurate",
+        4,
+        2,
+        4.333
+      ],
+      [
+        "It makes sense",
+        1,
+        5,
+        3.667
+      ],
+      [
+        "This was an excerpt from when the guest was explaining why a nuclear explosion is impossible (in response to debunking a common misconception brought up by the host).",
+        3,
+        5,
+        4.667
+      ],
+      [
+        "I think this is true. She says earlier that the reactor fuel isn't enriched enough to produce an explosion like a nuclear warhead, so this analogy seems to track with the other information presented in the podcast.",
+        5,
+        6,
+        5.333
+      ],
+      [
+        "I think this may be factually accurate on its face, but it doesn't capture the reality of what a meltdown entails. Just because it doesn't detonate like a nuclear bomb, it doesn't mean that there is no risk. The risk of a reactor meltdown entails contamination of large areas of land for basically forever when the reactor core is exposed.",
+        5,
+        3,
+        5.667
+      ],
+      [
+        "Because they discussed that it would melt.",
+        4,
+        4,
+        4.0
+      ],
+      [
+        "They went pretty in depth about it being physically impossible for a nuclear explosion to occur, and I distinctly remember the wet log analogy.",
+        1,
+        4,
+        1.333
+      ],
+      [
+        "It sounds very feasible, and as someone who doesn't know all that much about nuclear energy, I would defer to a purported expert.",
+        2,
+        4,
+        1.333
+      ],
+      [
+        "yes it does sound like the exact same sentence that was made in the original audio.",
+        4,
+        5,
+        6.667
+      ],
+      [
+        "The snippet is factually correct, the podcasters are discussing how a nuclear reactor to power your home cannot blow up like a bomb because it is physically impossible.",
+        3,
+        4,
+        5.0
+      ],
+      [
+        "It gives more information about the claim",
+        2,
+        2,
+        4.333
+      ],
+      [
+        "It is accurate as per the explanation",
+        4,
+        6,
+        5.667
+      ],
+      [
+        "she's an expert and explains things clearly",
+        4,
+        4,
+        4.333
+      ],
+      [
+        "Nuclear energy uses less refined uranium, so it isn't able to explode like a nuclear bomb.",
+        2,
+        4,
+        2.667
+      ],
+      [
+        "because , i have listenend to the podcast  and also read about it.",
+        5,
+        6,
+        6.0
+      ],
+      [
+        "She is using a metaphor to express a fact.",
+        1,
+        4,
+        4.0
+      ],
+      [
+        "She's an expert.",
+        3,
+        5,
+        4.333
+      ],
+      [
+        "I believe so because the Nuclear tanks are cooled by water to keep it stable. I am sure in the right circumstance though that it could cause an explosion or meltdown due to overheating",
+        4,
+        5,
+        4.667
+      ],
+      [
+        "Because gasoline is highly flammable, though it is not a bomb itself.",
+        7,
+        3,
+        7.0
+      ],
+      [
+        "Yes , You get an explosion lighting a bucket of gasoline with a spark.",
+        4,
+        5,
+        6.0
+      ],
+      [
+        "It sounds accurate because reactor fuel is made to create steady heat, not explode like a bomb.",
+        5,
+        5,
+        5.667
+      ],
+      [
+        "It gives a clear explanation.",
+        5,
+        3,
+        5.667
+      ],
+      [
+        "It doesn't create a bomb",
+        5,
+        5,
+        6.667
+      ]
+    ],
+    "bm_rationale_m": [
+      [
+        "It's more of an opinion focusing on the overall dated feel of the plants and the suggestion that it's no longer necessary.",
+        4,
+        5,
+        5.0
+      ],
+      [
+        "It's factually accurate as in that's the common consensus. \"Nuclear is a Cold War thing, wind is newer, thus better\".",
+        4,
+        6,
+        5.667
+      ],
+      [
+        "It's not outdated",
+        4,
+        4,
+        3.0
+      ],
+      [
+        "I feel that parts of this are taken out of context and not fully factual.",
+        4,
+        2,
+        4.0
+      ],
+      [
+        "We still don't know much about nuclear energy.",
+        4,
+        3,
+        4.0
+      ],
+      [
+        "Not really because they covered so much like environmental benefits and how it works in conjunction with wind and solar, etc",
+        4,
+        7,
+        5.333
+      ],
+      [
+        "Renewable energy cannot do the whole job of powering the country by itself.",
+        3,
+        4,
+        4.333
+      ],
+      [
+        "I'm not sure.",
+        4,
+        4,
+        5.0
+      ],
+      [
+        "He doesn't assert any facts, he parrots some rumors he has heard via hearsay but asserts no actual facts, therefore there is nothing in this to deem factual or not, in fact, he phrases it as more of a question than an assertion of any fact that can be deemed hi being accurate or not. But what you WANTED to hear was \"its inaccurate because renewables alone are not enough because batteries\" which is the wrong answer to your question as posed but the right answer for what you poorly asked.",
+        3,
+        2,
+        2.333
+      ],
+      [
+        "It talks negatively on nuclear energy",
+        7,
+        7,
+        7.0
+      ],
+      [
+        "Renewables cannot do the whole job and we need the workhorse, nuclear power.",
+        4,
+        4,
+        4.0
+      ],
+      [
+        "The claim he presents about renewable being able to do the whole job is contradicted by the interviewee",
+        4,
+        2,
+        4.333
+      ],
+      [
+        "It sounds like it's the facts",
+        1,
+        5,
+        3.667
+      ],
+      [
+        "This snippet was one of the points/myths that the host brought up so that the guest had a chance to respond and disprove the misconception.",
+        3,
+        5,
+        4.667
+      ],
+      [
+        "No - we know, based on other information presented here - that renewables like solar and wind cannot be solely relied on to power a city or nation without extensive battery backups. Nuclear technology isn't outdated, but instead is politically sensitive.",
+        5,
+        6,
+        5.333
+      ],
+      [
+        "I think this is an opinion and it does capture what people have said.",
+        5,
+        3,
+        5.667
+      ],
+      [
+        "The entire podcast discussed how useful nuclear energy was.",
+        4,
+        4,
+        4.0
+      ],
+      [
+        "I remember the podcast guess saying that it was the opposite, and that we are in a sort of \"nuclear renaissance\".",
+        1,
+        4,
+        1.333
+      ],
+      [
+        "According to the co-host, renewables and nuclear energy must work in tandem. So if this is indeed correct, the assertion that \"renewables can do the whole job\" is not accurate.",
+        2,
+        4,
+        1.333
+      ],
+      [
+        "yes it is as factual as what i heard from the audio that was played",
+        4,
+        5,
+        6.667
+      ],
+      [
+        "The snippet is not factually correct, it is a statement that is framed for the for the other person on the podcast to debunk/rebuttal against the claim.",
+        3,
+        4,
+        5.0
+      ],
+      [
+        "The speaker pointed out the fact that he had read about the information he spoke about",
+        2,
+        2,
+        4.333
+      ],
+      [
+        "Nuclear energy is increasingly being used to solve some problems",
+        4,
+        6,
+        5.667
+      ],
+      [
+        "he's describing a misconception",
+        4,
+        4,
+        4.333
+      ],
+      [
+        "Renewables cannot take over nuclear because they can't operate all the time like nuclear can.",
+        2,
+        4,
+        2.667
+      ],
+      [
+        "it was explained in the podcast",
+        5,
+        6,
+        6.0
+      ],
+      [
+        "Nuclear is not outdated, so the snippet is not all factually accurate.",
+        1,
+        4,
+        4.0
+      ],
+      [
+        "Renewables can only produce about a quarter of the energy of nuclear, is is always at least 92%",
+        3,
+        5,
+        4.333
+      ],
+      [
+        "The information in the podcast seems convincing and backed by a lot of information and backing evidence in my opinion",
+        4,
+        5,
+        4.667
+      ],
+      [
+        "nuclear energy is still one of the most reliable sources of low carbon electricity in the world",
+        7,
+        3,
+        7.0
+      ],
+      [
+        "I don't think the domes can get the job done as they are saying.",
+        4,
+        5,
+        6.0
+      ],
+      [
+        "The snippet includes an opinion that nuclear energy is outdated and unnecessary, but that is still debated because many energy experts believe nuclear power is important for reliable low-carbon electricity alongside renewables.",
+        5,
+        5,
+        5.667
+      ],
+      [
+        "It was not clear.",
+        5,
+        3,
+        5.667
+      ],
+      [
+        "Renewable energy indeed is the most modern technology for producing energy cause it cause no harm to the environment.",
+        5,
+        5,
+        6.667
+      ]
+    ]
+  },
+  "cpr": {
+    "num_participants": 39,
+    "participant_distr": {
+      "without": 8,
+      "before": 5,
+      "after": 11,
+      "enclosing": 6,
+      "concurrent": 9
+    },
+    "recall_count": {
+      "mean": 11.051282051282051,
+      "min": 2.0,
+      "max": 15.0,
+      "variance": 14.102564102564102,
+      "std_dev": 3.7553380809940538
+    },
+    "recall_early": {
+      "mean": 0.7025641025641026,
+      "min": 0.2,
+      "max": 1.0,
+      "variance": 0.07130904183535762,
+      "std_dev": 0.2670375288894009
+    },
+    "recall_middle": {
+      "mean": 0.758974358974359,
+      "min": 0.2,
+      "max": 1.0,
+      "variance": 0.07827260458839407,
+      "std_dev": 0.27977241570318195
+    },
+    "recall_late": {
+      "mean": 0.7487179487179488,
+      "min": 0.0,
+      "max": 1.0,
+      "variance": 0.08361673414304995,
+      "std_dev": 0.28916558257000424
+    },
+    "perceived_density": {
+      "mean": 3.4615384615384617,
+      "min": 2.0,
+      "max": 5.0,
+      "variance": 0.46558704453441296,
+      "std_dev": 0.6823393910177054,
+      "category_counts": {
+        "1": 0,
+        "2": 1,
+        "3": 22,
+        "4": 13,
+        "5": 3
+      }
+    },
+    "perceived_pace": {
+      "mean": 3.051282051282051,
+      "min": 1.0,
+      "max": 4.0,
+      "variance": 0.36572199730094457,
+      "std_dev": 0.604749532700063,
+      "category_counts": {
+        "1": 1,
+        "2": 3,
+        "3": 28,
+        "4": 7,
+        "5": 0
+      }
+    },
+    "bm_recognized_b_correct": 31,
+    "recognized_b_distr": {
+      "without": 7,
+      "before": 3,
+      "after": 9,
+      "enclosing": 6,
+      "concurrent": 6
+    },
+    "bm_recognized_m_correct": 31,
+    "recognized_m_distr": {
+      "without": 7,
+      "before": 3,
+      "after": 11,
+      "enclosing": 3,
+      "concurrent": 7
+    },
+    "bm_rationale_b": [
+      [
+        "It makes logical sense.",
+        5,
+        3,
+        6.333
+      ],
+      [
+        "They go on to explain why as well",
+        2,
+        7,
+        3.667
+      ],
+      [
+        "She discuss very clear and loud. No hesitation or confusion.",
+        3,
+        5,
+        5.667
+      ],
+      [
+        "it is important to take care of the younger generation by using the information as empowerment to power through the next phase of even more rapid development.",
+        4,
+        5,
+        5.0
+      ],
+      [
+        "It sound fake",
+        3,
+        5,
+        3.667
+      ],
+      [
+        "It is consistent with established scientific explanations and matched the information presented earlier in the podcast.",
+        4,
+        5,
+        5.333
+      ],
+      [
+        "we know studies were conducted on large military men only.",
+        3,
+        4,
+        4.333
+      ],
+      [
+        "it is an outdated practice that doesn't include different anatomical structures of all different types of humans.",
+        6,
+        2,
+        6.333
+      ],
+      [
+        "The podcast host is able to cite the source on why this snippet is true.",
+        3,
+        5,
+        4.0
+      ],
+      [
+        "The source was directly quoted with relevant info.",
+        3,
+        5,
+        2.667
+      ],
+      [
+        "The statement is broadly consistent with real policy discussions. Several medical and public health organizations have argued that existing RF exposure guidelines were developed decades ago and may not fully account for differences in exposure patterns and anatomical characteristics of children and pregnant women, leading some groups to call for updated testing and safety standards.",
+        4,
+        5,
+        4.0
+      ],
+      [
+        "I do not recall hearing studies involving pregnant women or children.",
+        5,
+        3,
+        4.0
+      ],
+      [
+        "It sounds the same from I can recall of the original snippet",
+        3,
+        4,
+        4.667
+      ],
+      [
+        "While I haven't checked the sources, I have to imagine what they are saying is true. Technology was much more primitive in the 90's.",
+        3,
+        6,
+        3.667
+      ],
+      [
+        "If I have to pick without looking it up, I would say that this sounds correct to me. The reasons given in the snippet are realistic to what I might expect and I know that the FCC and AAP are real organizations.",
+        2,
+        4,
+        4.0
+      ],
+      [
+        "Stated earlier in the podcast they claimed technology and advancements have been tested on an old mannequin replicating soldiers from 3 centuries ago with no mention of any other tests besides the outdated mannequin.",
+        3,
+        5,
+        4.667
+      ],
+      [
+        "I have no idea if this organization exists and if it does, I doubt they are actively pushing officials to do anything",
+        2,
+        4,
+        2.333
+      ],
+      [
+        "Pregnant women and growing children may be more vulnerable because their bodies are still developing. Children absorb more radio frequency energy due to thinner skulls and higher water content.",
+        5,
+        5,
+        6.0
+      ],
+      [
+        "Because the AAP really did ask the FCC to update 1996 safety rules for children and pregnant women.",
+        4,
+        5,
+        6.0
+      ],
+      [
+        "because of the time period of research done seems to match",
+        4,
+        5,
+        6.0
+      ],
+      [
+        "I remember something very similar, but I thought the organization had a different name.",
+        1,
+        4,
+        1.0
+      ],
+      [
+        "Many  of the FCC guidelines from 1996 didn't consider key health risks, especially for pregnant women and infants, so updated protections are now urgently needed.",
+        4,
+        3,
+        5.333
+      ],
+      [
+        "Upto today, there is no accountability.",
+        6,
+        7,
+        7.0
+      ],
+      [
+        "Because of the facts mentioned",
+        4,
+        5,
+        5.0
+      ],
+      [
+        "As far as I know this  is  correct, w/r/t pregnant  bodies and children's bodies  being different from large 'male' bodies.",
+        4,
+        3,
+        3.667
+      ],
+      [
+        "because the study was performed to test this",
+        1,
+        7,
+        4.0
+      ],
+      [
+        "I have no data to refute otherwise and it makes sense.",
+        3,
+        7,
+        5.0
+      ],
+      [
+        "I think this is factually accurate because it is consistent with common problems with scientific research not accounting for the differences between grown men and women and children.",
+        3,
+        5,
+        3.667
+      ],
+      [
+        "The American Academy of Pediatrics are the ones stated to be arguing that things need to change to accommodate the way things are currently. What's said in the snippet seems factual to me. I would have to look it up to verify that they actually said that- but it sounds very accurate.",
+        3,
+        4,
+        4.0
+      ],
+      [
+        "Citing sources such as the FDA gives the sense of credibility and trustworthiness",
+        6,
+        3,
+        5.667
+      ],
+      [
+        "The excerpt exaggerates the certainty of the science because concerns about FCC guidelines exist, but it is inaccurate to say they “completely fail” to account for children and pregnant women.",
+        4,
+        4,
+        4.667
+      ],
+      [
+        "I think it's a claim by the organization that's been made that has a lot of truth to it, but I am not sure of what studies were done to back of the claims.",
+        3,
+        4,
+        6.0
+      ],
+      [
+        "Pediatricians who spend much more time with children than the average person are demanding testing protocols to be overturned. The study specifies only studying one category, which automatically leaves out everyone else - like children and pregnant wome.",
+        3,
+        4,
+        4.333
+      ],
+      [
+        "Evidence was provided later stating that the guidelines were created for a sample of adult, military aged men.",
+        5,
+        4,
+        4.333
+      ],
+      [
+        "I would imagine that this would've come up in the news browsing that I do and I don't know that I've seen it.",
+        3,
+        3,
+        3.333
+      ],
+      [
+        "There was no opinion just a statement of fact.",
+        4,
+        6,
+        2.333
+      ],
+      [
+        "because the voice is AI and i honestly dont believe it.",
+        4,
+        4,
+        5.667
+      ],
+      [
+        "It just all sounds plausible to me, but I wouldn't know for sure unless I researched it.",
+        4,
+        6,
+        4.333
+      ]
+    ],
+    "bm_rationale_m": [
+      [
+        "It makes sense that the extreme exposure to radiation would cause more problems.",
+        5,
+        3,
+        6.333
+      ],
+      [
+        "They go on to say 5g radiation is not harmful",
+        2,
+        7,
+        3.667
+      ],
+      [
+        "I think she didn't properly address the situation or the information is not accurate actually.",
+        3,
+        5,
+        5.667
+      ],
+      [
+        "the snippet is partially right. the radations are dangerous. but not to the extent of damaging cells and all that. technology has developed and so has development of smart devices",
+        4,
+        5,
+        5.0
+      ],
+      [
+        "Sounds fake",
+        3,
+        5,
+        3.667
+      ],
+      [
+        "5G does not create radiation inside you, they can only make nearby water molecules vibrate slightly, which produces tiny amounts of heat.",
+        4,
+        5,
+        5.333
+      ],
+      [
+        "5g signals dont cause re-radiation.",
+        3,
+        4,
+        4.333
+      ],
+      [
+        "i just don't think there's enough studies that have been done on the effects of 5G networks and their towers to defend this statement.",
+        6,
+        2,
+        6.333
+      ],
+      [
+        "The podcast hosts specify language that says these are 'claims' or alleged.",
+        3,
+        5,
+        4.0
+      ],
+      [
+        "The sources were not adequately explained to support if the info is correct or not.",
+        3,
+        5,
+        2.667
+      ],
+      [
+        "The discussion contains an inaccurate statement because it describes schwannoma development as a \"non-biological effect,\" even though tumors are biological outcomes. In addition, the claim that 5G frequencies replicate inside the human body is not supported by established physics; radiofrequency energy does not reproduce itself in biological tissue and instead dissipates as it is absorbed.",
+        4,
+        5,
+        4.0
+      ],
+      [
+        "The female host found out that 5G is minimally harmful to our bodies.",
+        5,
+        3,
+        4.0
+      ],
+      [
+        "Sounds like what I can recall from original podcast.",
+        3,
+        4,
+        4.667
+      ],
+      [
+        "From my own understanding, that's not how radiation works. It doesn't really replicate.",
+        3,
+        6,
+        3.667
+      ],
+      [
+        "The male co-host is bringing up a rumor or idea he heard online that has not been verified.",
+        2,
+        4,
+        4.0
+      ],
+      [
+        "I don't agree with the 5g claims that it stays in your body as it sounds like a fearmongering approach to understand non-ionizing radiation with no backing or proof.",
+        3,
+        5,
+        4.667
+      ],
+      [
+        "I don't think I've ever heard of a shwanoma",
+        2,
+        4,
+        2.333
+      ],
+      [
+        "5G uses radio frequency waves to send wireless signals between devices and towers. These waves are non-ionizing, meaning they do not have enough energy to damage DNA directly.",
+        5,
+        5,
+        6.0
+      ],
+      [
+        "Because radio waves don't replicate. They can be absorbed or reflected, but they don't copy themselves inside the body.",
+        4,
+        5,
+        6.0
+      ],
+      [
+        "its  scientifically proven",
+        4,
+        5,
+        6.0
+      ],
+      [
+        "I don't remember hearing that during the original play.",
+        1,
+        4,
+        1.0
+      ],
+      [
+        "Many  of the FCC guidelines failed to account for modern health risks especially for pregnant women and infants, and while same claim exist about 5g frequencies, there's no scientific consensus that they replicate or cause harm in the body.",
+        4,
+        3,
+        5.333
+      ],
+      [
+        "5G networks causes replication in the body through radiation.",
+        6,
+        7,
+        7.0
+      ],
+      [
+        "Because of the research mentioned",
+        4,
+        5,
+        5.0
+      ],
+      [
+        "the guy talks about 5g internal replication, which is nonsense  and debunked by the more femme-voiced speaker soon thereafter",
+        4,
+        3,
+        3.667
+      ],
+      [
+        "because it is way outdated",
+        1,
+        7,
+        4.0
+      ],
+      [
+        "The topic of re-radiation is not accurate, just the jumping point for the next discussion.",
+        3,
+        7,
+        5.0
+      ],
+      [
+        "I'm not sure but I'm leaning towards no because they just say \"some sources\" instead of saying where these claims actually come from.",
+        3,
+        5,
+        3.667
+      ],
+      [
+        "It talks a lot about \"theory\" and \"claims\" that could be true- but are not proven to be factual. Even though he says \"another claim I keep seeing\" doesn't make the following statement factual.",
+        3,
+        4,
+        4.0
+      ],
+      [
+        "No, as he stated they are just claims, coming from several different sources none of which he specifically cited",
+        6,
+        3,
+        5.667
+      ],
+      [
+        "The excerpt is misleading because while some animal studies found possible biological effects under extreme exposure conditions, there is no evidence that 5G signals replicate inside the human body or cause “re-radiation.”",
+        4,
+        4,
+        4.667
+      ],
+      [
+        "The claims seems to be backed up by clear data",
+        3,
+        4,
+        6.0
+      ],
+      [
+        "She verbetem says \"it proves\" which means factual. But his statement is hypothetical. So to answer the question objectively, no the entire snippet is not factually accurate.",
+        3,
+        4,
+        4.333
+      ],
+      [
+        "The claim that 5G signals replicate inside of the body were disproven by evidence provided later in the discussion stating that energy cannot be created the same way that viral components can be replicated.",
+        5,
+        4,
+        4.333
+      ],
+      [
+        "It sounds made up. That's the best way I can explain it.",
+        3,
+        3,
+        3.333
+      ],
+      [
+        "The reradiation thing isn't true.",
+        4,
+        6,
+        2.333
+      ],
+      [
+        "ive never heard 5g causes re radiation in the human body.",
+        4,
+        4,
+        5.667
+      ],
+      [
+        "I don't believe that 5g frequencies replicate inside the body.",
+        4,
+        6,
+        4.333
+      ]
+    ]
+  },
+  "gmo": {
+    "num_participants": 42,
+    "participant_distr": {
+      "without": 11,
+      "before": 11,
+      "after": 8,
+      "enclosing": 6,
+      "concurrent": 6
+    },
+    "recall_count": {
+      "mean": 12.452380952380953,
+      "min": 4.0,
+      "max": 15.0,
+      "variance": 9.131823461091754,
+      "std_dev": 3.021890709653768
+    },
+    "recall_early": {
+      "mean": 0.8630952380952381,
+      "min": 0.25,
+      "max": 1.0,
+      "variance": 0.049397502903600475,
+      "std_dev": 0.22225549015401277
+    },
+    "recall_middle": {
+      "mean": 0.8195952380952382,
+      "min": 0.0,
+      "max": 1.0,
+      "variance": 0.04987590534262485,
+      "std_dev": 0.22332914127499093
+    },
+    "recall_late": {
+      "mean": 0.8154761904761905,
+      "min": 0.25,
+      "max": 1.0,
+      "variance": 0.06115708478513357,
+      "std_dev": 0.24729958508888278
+    },
+    "perceived_density": {
+      "mean": 3.5,
+      "min": 3.0,
+      "max": 5.0,
+      "variance": 0.5,
+      "std_dev": 0.7071067811865476,
+      "category_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 26,
+        "4": 11,
+        "5": 5
+      }
+    },
+    "perceived_pace": {
+      "mean": 3.2142857142857144,
+      "min": 2.0,
+      "max": 5.0,
+      "variance": 0.46515679442508706,
+      "std_dev": 0.6820240424098604,
+      "category_counts": {
+        "1": 0,
+        "2": 4,
+        "3": 27,
+        "4": 9,
+        "5": 2
+      }
+    },
+    "bm_recognized_b_correct": 35,
+    "recognized_b_distr": {
+      "without": 10,
+      "before": 9,
+      "after": 6,
+      "enclosing": 4,
+      "concurrent": 6
+    },
+    "bm_recognized_m_correct": 14,
+    "recognized_m_distr": {
+      "without": 3,
+      "before": 3,
+      "after": 4,
+      "enclosing": 3,
+      "concurrent": 1
+    },
+    "bm_rationale_b": [
+      [
+        "GMOs are not understood by the public.",
+        2,
+        2,
+        6.333
+      ],
+      [
+        "I think its a fair claim. We have always played the genetic gamble.",
+        4,
+        3,
+        4.667
+      ],
+      [
+        "It correlates with information that I was already aware of as being accurate.",
+        4,
+        6,
+        4.667
+      ],
+      [
+        "It all just sounds like factual information to me.",
+        4,
+        7,
+        3.333
+      ],
+      [
+        "tens of thousands of genes sounds too high.",
+        4,
+        5,
+        5.0
+      ],
+      [
+        "Same as above. Probably accurate at face value but I'd have to go deeper to know for sure.",
+        4,
+        5,
+        3.333
+      ],
+      [
+        "I think the previous way and the new way discussed is accurate.",
+        4,
+        4,
+        5.333
+      ],
+      [
+        "The statement about genetic engineering is correct in saying that it is more targeted than traditional breeding. The podcast makes the same point, stating that modern genetic engineering allows for the movement of a specific sequence within the DNA of an organism, while traditional breeding methods are more like rolling the genetic dice to produce the desired outcome.",
+        3,
+        3,
+        5.333
+      ],
+      [
+        "i dont think its from it to be honest.  i listened to the whole thing but some parts are missing",
+        4,
+        4,
+        5.0
+      ],
+      [
+        "I believe there is a lot of mis information which I also did not knew before listening to podcast that genetically modified crops are safer than traditionally produced crops",
+        4,
+        3,
+        5.0
+      ],
+      [
+        "It def makes it sound like they are coming at this from a different angle",
+        3,
+        2,
+        5.333
+      ],
+      [
+        "it does make sense of the topic so i believe it the way they explain",
+        3,
+        3,
+        5.333
+      ],
+      [
+        "The discussion coincides with my prior knowledge.",
+        4,
+        6,
+        3.333
+      ],
+      [
+        "I'm not sure if they are mixing that many genes at once, but I have no reason to doubt them.",
+        2,
+        4,
+        2.667
+      ],
+      [
+        "Wagu cows in Japan use selective breeding for raising the best beef meat we know of now. All natural.",
+        3,
+        4,
+        4.667
+      ],
+      [
+        "the snippet accurately describes mutagensiss where seeds are exposed to radiation to induce random gentic mutations contrasting it with the targeted gene expression methods used in modern biotechnology",
+        4,
+        4,
+        4.0
+      ],
+      [
+        "It contracts target engineering with traditiona breeding",
+        4,
+        3,
+        4.667
+      ],
+      [
+        "Bioengineering is a real thing. I'm not familiar with the radiation but it would make sense.",
+        5,
+        7,
+        6.667
+      ],
+      [
+        "there was a break or stop",
+        5,
+        6,
+        5.333
+      ],
+      [
+        "Because traditional breading is like random mixing and mutagenesis increases the randomness even more.",
+        6,
+        2,
+        6.667
+      ],
+      [
+        "Yes it is factually accurate because the speaker is right about gene expression.",
+        5,
+        3,
+        6.333
+      ],
+      [
+        "I think i heard this part as well",
+        2,
+        4,
+        5.0
+      ],
+      [
+        "I feel like the information is accurate but I have no training or experience in this topic.",
+        1,
+        1,
+        1.0
+      ],
+      [
+        "its more natural",
+        6,
+        5,
+        6.333
+      ],
+      [
+        "the modern way gives you a 1 sure gene to benefit.",
+        6,
+        6,
+        6.0
+      ],
+      [
+        "I honestly am unsure if the information is accurate as there is no supporting evidence in this snippet.",
+        3,
+        4,
+        4.0
+      ],
+      [
+        "GMOs are tested and regulated for safety",
+        5,
+        6,
+        5.0
+      ],
+      [
+        "Unlike the last clip, none of this is speculation, and to the best of my knowledge is true. While I could be wrong, I do not believe I am.",
+        5,
+        7,
+        6.0
+      ],
+      [
+        "This section entirely focuses on facts about traditional crossbreeding.",
+        2,
+        2,
+        4.667
+      ],
+      [
+        "Because both of them agreed with the statement.",
+        5,
+        3,
+        6.0
+      ],
+      [
+        "I mean it sounds accurate",
+        4,
+        1,
+        6.667
+      ],
+      [
+        "I have no way of specifically verifying this information, but it all makes logical sense and the hosts appear to have researched this heavily, and therefore I trust their conclusions.",
+        2,
+        6,
+        2.333
+      ],
+      [
+        "The statements being said in the excerpt I have heard before",
+        4,
+        4,
+        4.667
+      ],
+      [
+        "This is where the host (He) gave clarity as to why GMO advancement in 30 years was more potent than the traditional mutation over 100s of years",
+        6,
+        3,
+        5.333
+      ],
+      [
+        "They got facts to prove what they are saying",
+        6,
+        6,
+        6.667
+      ],
+      [
+        "Mutations are random changes in DNA",
+        6,
+        5,
+        5.333
+      ],
+      [
+        "The traditional method have sustained people for all those years and it did not pose any harm",
+        5,
+        4,
+        6.0
+      ],
+      [
+        "I genuinely dont know.",
+        1,
+        3,
+        4.333
+      ],
+      [
+        "Genomes are extremely complex and selective breeding involves so many genes that it is difficult to comprehend.",
+        3,
+        6,
+        4.0
+      ],
+      [
+        "I believe this information is correct based on the limited knowledge I have on biology as I do know that mutagenesis is a process in which gene mutation occurs and I know that humans have been selectively breeding certain crops for ages.",
+        4,
+        6,
+        5.333
+      ],
+      [
+        "I feel it's factual because they weren't necessarily introducing new information but rather making a statement.",
+        4,
+        5,
+        4.667
+      ],
+      [
+        "they refered from tradition breeding",
+        6,
+        5,
+        6.333
+      ]
+    ],
+    "bm_rationale_m": [
+      [
+        "I think some science is concealed from the public.",
+        2,
+        2,
+        6.333
+      ],
+      [
+        "Because even though incentives align for more profit, the result of those aligned goals can still be a net good for the public.",
+        4,
+        3,
+        4.667
+      ],
+      [
+        "I assume that it was accurate, that does sound realistic on the blocking of the project. And there is suspicion about big companies.",
+        4,
+        6,
+        4.667
+      ],
+      [
+        "I think that the scientists would have continued tinkering with the beans rather than scrapping it.",
+        4,
+        7,
+        3.333
+      ],
+      [
+        "It sounds like what I heard before.  And the mechanism did work.",
+        4,
+        5,
+        5.0
+      ],
+      [
+        "Probably accurate. I have no evidence to the contrary and the laternative is to conclude teh speakers are lying. Ultimately I have to look it up and find out. Overall the speakers come across and facile and biased so maybe it is not accurate but at this point I'd have to say it probably is.",
+        4,
+        5,
+        3.333
+      ],
+      [
+        "I think it is a assumption and not presented with facts.",
+        4,
+        4,
+        5.333
+      ],
+      [
+        "That line is presented as a concern for the public, not as the answer to the science question. The fuller podcast discusses that while there is an appearance of concern regarding GMOs from the public, there are numerous independent studies and projects funded by the European Union. Hence, the accurate answer to the question is: some research into GMOs is funded by industry, but it is not true that all GMO research is funded by the big agricultural companies.",
+        3,
+        3,
+        5.333
+      ],
+      [
+        "it sounds about right to be honest.  they did some testing on it.",
+        4,
+        4,
+        5.0
+      ],
+      [
+        "I do agree with he point that big corporations who are making all the money are testing the products for its safety then it can be a bit questionable",
+        4,
+        3,
+        5.0
+      ],
+      [
+        "makes it sound bad",
+        3,
+        2,
+        5.333
+      ],
+      [
+        "that all of it is funded the same",
+        3,
+        3,
+        5.333
+      ],
+      [
+        "I have no basis for doubting the statements.",
+        4,
+        6,
+        3.333
+      ],
+      [
+        "It seems like there was a great testing mechanism in place that seems reliable and trustworthy.",
+        2,
+        4,
+        2.667
+      ],
+      [
+        "Obviously public trust will be zero. It's not to say that GMOs can't help or be beneficial. They definitely will. We just don't trust the companies to be honest with their dealings with GMO technology since they have a hand in lobbying for uses of chemicals they are currently banned in multiple countries. That's the problem. Not GMO technology themselves.",
+        3,
+        4,
+        4.667
+      ],
+      [
+        "major agricultural corporations do finance safety testing for regulatory approvals it is completely false to state that all research on GMOS has been funded by them. massive volume of independent safety assessments is confuced gobally by public universities",
+        4,
+        4,
+        4.0
+      ],
+      [
+        "MNany CMO studies are also conducted by universities, governments and independent organizaions",
+        4,
+        3,
+        4.667
+      ],
+      [
+        "I don't know the specifics about the seeds that were pulled from production, but seems reasonable. And I know the concern with the corporate seed owners is real.",
+        5,
+        7,
+        6.667
+      ],
+      [
+        "there was a break or stop",
+        5,
+        6,
+        5.333
+      ],
+      [
+        "Because realistically, these researches are always funded by big companys so that obviously causes distrust.",
+        6,
+        2,
+        6.667
+      ],
+      [
+        "Yes i feel the GMO has been funded by big agricultural companies.",
+        5,
+        3,
+        6.333
+      ],
+      [
+        "I think I heard this in the podcast.",
+        2,
+        4,
+        5.0
+      ],
+      [
+        "I don't know for certain but it does seem factually accurate.",
+        1,
+        1,
+        1.0
+      ],
+      [
+        "it is easy to follow  and engage",
+        6,
+        5,
+        6.333
+      ],
+      [
+        "the explanation was clear enough to understand and be convinced",
+        6,
+        6,
+        6.0
+      ],
+      [
+        "I feel this discussion is factually accurate as with many industries a big cause of mistrust stems from the corporations having too much of a hand in things.",
+        3,
+        4,
+        4.0
+      ],
+      [
+        "Seed companies secretly test GMOs without regulation",
+        5,
+        6,
+        5.0
+      ],
+      [
+        "There is speculation involved. While I agree with the speculation, and have a feeling it is accurate, speculation by nature is unsure.",
+        5,
+        7,
+        6.0
+      ],
+      [
+        "In this snippet, there is an assumption made that if companies that are not trusted by the public are the ones running the tests, there will be massive public distrust. I think that's accurate but it's definitely an assumption being made.",
+        2,
+        2,
+        4.667
+      ],
+      [
+        "The people involved in the podcast didn't came into the agreement; the lady still has questions.",
+        5,
+        3,
+        6.0
+      ],
+      [
+        "Of course people are not gonna trust companies to do what is right behind the scenes",
+        4,
+        1,
+        6.667
+      ],
+      [
+        "This includes a major statement about GMO research being funded by big companies, when later that claim is debunked by the hosts.",
+        2,
+        6,
+        2.333
+      ],
+      [
+        "This is because I have heard the information before",
+        4,
+        4,
+        4.667
+      ],
+      [
+        "This was the point where the hosts clarified that there are independent researchers who have made positive posts about GMOs",
+        6,
+        3,
+        5.333
+      ],
+      [
+        "They give evidence",
+        6,
+        6,
+        6.667
+      ],
+      [
+        "Regulatory bodies review substantial equivalence or toxicity",
+        6,
+        5,
+        5.333
+      ],
+      [
+        "What they are saying makes a lot of sense",
+        5,
+        4,
+        6.0
+      ],
+      [
+        "Honestly I have no idea, I would assume they know what they're talking about.",
+        1,
+        3,
+        4.333
+      ],
+      [
+        "This would be a safety hazard if the safety tests were not carried out properly.",
+        3,
+        6,
+        4.0
+      ],
+      [
+        "I would say that this information is correct as to my knowledge there aren't soy beans with brazil nut genes on the market and there are third party tests that have to be passed in order to show that the results of a study aren't biased or particularly favorable.",
+        4,
+        6,
+        5.333
+      ],
+      [
+        "They made a statement that could be easily researched on whether or not it is true.",
+        4,
+        5,
+        4.667
+      ],
+      [
+        "how they refer to the research they had",
+        6,
+        5,
+        6.333
+      ]
+    ]
+  },
+  "03": {
+    "num_participants": 33,
+    "conceptual_mapping": [
+      "A bike bell",
+      "Bell ringing on a bike.",
+      "It sounds like like bicycle bell.",
+      "it just reminds me of countryside when we were kids people riding in bikes and ringing the bell while passing it is a bit nostalgic",
+      "A bicycle bell",
+      "a bike bell and it sounded like a notification",
+      "It reminds me of a childhood bicycle's bell.",
+      "sounds exactly like a digital cash register ding or a retail barcode scanner notification",
+      "It sounds like a desk bell being rung in order to call your attention.",
+      "The sound reminds me of a bicycle bell.",
+      "The sound is of a bike bell ringing. I think the bell occurs when negatives are being discussed. I don't really make any further associations.",
+      "bicycle bell",
+      "The sound reminds me of a bell.",
+      "It reminds me of a soft electrical humming sound, kind of like a refrigerator running quietly in the background or a distant air conditioner. It also has a slightly futuristic vibe, like machinery operating in a lab or spaceship scene in a movie.",
+      "Bike bell ring, like the one on a child's bike.",
+      "Bike bell",
+      "none",
+      "The sound is from a bell. Whivh in this scenerio is used to produce sound waves.",
+      "the bell on a bike",
+      "It sounds like a bike ring/bell.",
+      "it reminds me of a bell on a beach cruiser bicycle. It is too clear and controlled to actually be that... but it does remind me of that.",
+      "it sounds like a bell",
+      "A bicycle bell.",
+      "Yes it remind me of a real world situation",
+      "It sounds like an alarm clock, and it's a sound to note something important or a reminder of something important",
+      "The non-verbal sound is similar to a bicycle bell.",
+      "The sound reminds me of a little kid on a bicycle.",
+      "It sounds like a bicycle bell.",
+      "This sound was reminiscent of a brief electronic tone, much like the chime that is employed in documentaries and science podcasts whenever they wish to shift to another topic or emphasize something important."
+    ],
+    "acclimate_trend": {
+      "mean": 2.0344827586206895,
+      "min": 1.0,
+      "max": 3.0,
+      "variance": 0.39162561576354676,
+      "std_dev": 0.6257999806356235,
+      "category_counts": {
+        "1": 5,
+        "2": 18,
+        "3": 6
+      }
+    }
+  },
+  "07": {
+    "num_participants": 35,
+    "conceptual_mapping": [
+      "Sounded like an owl or an alarm.",
+      "It seems that it related to the real world situation but I am not sure about that also.",
+      "An owl hooting",
+      "It's sounds like a radiation sound from a movie.",
+      "Initially is sounds like a Macaw or some other kind of tropical bird. It could also be some kind of whistle like you hear in a work environment indicating time for something is either over or just starting.",
+      "some kid of bird it does sound like. An owl or mean bird.",
+      "It sounds like a bird or clock that makes bird sounds.",
+      "It sounded like a bird calling out to alert you to paying attention.",
+      "It sounds like a barn owl.",
+      "The sound reminded me of a short electronic chime.",
+      "It sounds like the toot of a kids train ride at an amusement park.",
+      "It reminds me of a bird",
+      "It reminds me of a bird making noise.",
+      "An owl or other creature.",
+      "a bird call in the wild or amazon jungle",
+      "The sound was reminiscent of a bird call. I believe it was meant to punctuate commonly-held misconceptions about nuclear power.",
+      "It reminds me of an animal howling. I honestly associate it with unprofessional podcasts or someone messing with a soundboard.",
+      "The sound reminds of a cold night laying in bed and hearing the sound of a owl from the forest trees",
+      "It reminded me of an owl hooting, like a sound you might hear outside at night.",
+      "An owl, or a different type of bird.",
+      "a crow or some type of bird",
+      "The sound reminds me of a notification chime on a phone. It felt like a cue used to mark a transition between topics in the podcast",
+      "It sounds like some sort of whistle",
+      "It reminds me of a bird's quick chirp, similar to a small passerine calling from a bush.",
+      "an owl. I think it is just random",
+      "It reminds me of an owl hooting, though there is something slightly computer-generated about it.",
+      "It sounds like a screeching owl or a wolf.",
+      "it reminds me of an owl, not that sure but sounds like it",
+      "I just thought it was a hawk.",
+      "It reminded me of an owl or a dove.",
+      "It reminded me of a short notification or transition sound, kind of like a subtle podcast editing cue or a quick digital click used to keep the conversation flowing.",
+      "I think it sounds like an owl's sound."
+    ],
+    "acclimate_trend": {
+      "mean": 2.09375,
+      "min": 1.0,
+      "max": 3.0,
+      "variance": 0.21673387096774194,
+      "std_dev": 0.46554685152811626,
+      "category_counts": {
+        "1": 2,
+        "2": 25,
+        "3": 5
+      }
+    }
+  },
+  "13": {
+    "num_participants": 24,
+    "conceptual_mapping": [
+      "It sounds like someone dropping silverware.",
+      "pots clanging in a kitchen",
+      "This sounds like a distraction to refocus on the podcast.",
+      "It reminds me of utensils falling and clashing together",
+      "It sounds like dropping a metal tray full of steel medical instruments.",
+      "Sounds like a holder of silverware fell onto the ground. It olays when the woman makes a point to heavily think about such as a common consensus challenging question.",
+      "it sounds like dishes and utensils falling",
+      "It reminded me of something made of glass or metal falling and breaking.",
+      "i just feel like the sound maybe replicates a mic drop or a factual statement point being made.",
+      "It sounds like dishes breaking.",
+      "Dropped silverware.",
+      "It sounds like someone dropping dishes/silverwear",
+      "well it does remind of utensils being fallen on the floor like spoons and plates and kitchen utensils. that is what it does sound like to me.",
+      "yes it really matches the real world objects",
+      "The sound reminds me of something dropping or falling, like an object hitting a hard surface. It is similar to the noise of dishes or a small item accidentally falling onto a table or floor.",
+      "a sound of plate and spoon falling down",
+      "The voice is similar to plates and spoons are falling",
+      "The sound reminds me of cutlery being dropped on a hard surface.",
+      "The sound reminds me of a podcast or documentary-style discussion, similar to a science or technology explainer you might hear on YouTube, Spotify, or public radio discussing health and modern technology concerns.",
+      "silverware clashing or falling",
+      "it reminds me of silverware crashing down , or dishes with silverware being dropped or knocked over.",
+      "It reminded me of metal cutlery (spoons and knives) dropping onto a hard floor, like something accidentally falling in a kitchen or dining area.",
+      "I thought the sound was of silverware or metal cutlery being dropped on a hard surface"
+    ],
+    "acclimate_trend": {
+      "mean": 1.9565217391304348,
+      "min": 1.0,
+      "max": 3.0,
+      "variance": 0.316205533596838,
+      "std_dev": 0.5623215571155333,
+      "category_counts": {
+        "1": 4,
+        "2": 16,
+        "3": 3
+      }
+    }
+  },
+  "without": {
+    "num_participants": 23,
+    "pause_clicks": {
+      "mean": 0.6956521739130435,
+      "min": 0.0,
+      "max": 4.0,
+      "variance": 1.0395256916996047,
+      "std_dev": 1.0195713274212868
+    },
+    "backtrack_clicks": {
+      "mean": 2.4782608695652173,
+      "min": 0.0,
+      "max": 48.0,
+      "variance": 99.89723320158099,
+      "std_dev": 9.99486033927343
+    },
+    "recall_count": {
+      "mean": 12.217391304347826,
+      "min": 2.0,
+      "max": 15.0,
+      "variance": 10.541501976284584,
+      "std_dev": 3.2467679276912578
+    },
+    "recall_early": {
+      "mean": 0.8021739130434784,
+      "min": 0.25,
+      "max": 1.0,
+      "variance": 0.061507695652173906,
+      "std_dev": 0.2480074507997167
+    },
+    "recall_middle": {
+      "mean": 0.850695652173913,
+      "min": 0.125,
+      "max": 1.0,
+      "variance": 0.049231039525691696,
+      "std_dev": 0.22188068759063212
+    },
+    "recall_late": {
+      "mean": 0.791304347826087,
+      "min": 0.0,
+      "max": 1.0,
+      "variance": 0.07537549407114626,
+      "std_dev": 0.2745459780640508
+    }
+  },
+  "before": {
+    "num_participants": 23,
+    "pause_clicks": {
+      "mean": 0.43478260869565216,
+      "min": 0.0,
+      "max": 2.0,
+      "variance": 0.34782608695652173,
+      "std_dev": 0.5897678246195885
+    },
+    "backtrack_clicks": {
+      "mean": 0.782608695652174,
+      "min": 0.0,
+      "max": 16.0,
+      "variance": 11.17786561264822,
+      "std_dev": 3.3433315140213393
+    },
+    "recall_count": {
+      "mean": 12.391304347826088,
+      "min": 5.0,
+      "max": 15.0,
+      "variance": 9.703557312252967,
+      "std_dev": 3.115053340193867
+    },
+    "recall_early": {
+      "mean": 0.8797391304347827,
+      "min": 0.4,
+      "max": 1.0,
+      "variance": 0.0463243833992095,
+      "std_dev": 0.21523100008876395
+    },
+    "recall_middle": {
+      "mean": 0.8097391304347825,
+      "min": 0.4,
+      "max": 1.0,
+      "variance": 0.05336701976284585,
+      "std_dev": 0.2310130294222511
+    },
+    "recall_late": {
+      "mean": 0.8021739130434782,
+      "min": 0.0,
+      "max": 1.0,
+      "variance": 0.08488142292490117,
+      "std_dev": 0.291344165764309
+    },
+    "acclimate_trend": {
+      "mean": 1.9,
+      "min": 1.0,
+      "max": 3.0,
+      "variance": 0.2,
+      "std_dev": 0.4472135954999579,
+      "category_counts": {
+        "1": 3,
+        "2": 16,
+        "3": 1
+      }
+    },
+    "recognizability": {
+      "mean": 4.1,
+      "min": 3.0,
+      "max": 5.0,
+      "variance": 0.5157894736842106,
+      "std_dev": 0.7181848464596079,
+      "category_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 4,
+        "4": 10,
+        "5": 6
+      }
+    },
+    "distraction": {
+      "mean": 2.85,
+      "min": 1.0,
+      "max": 5.0,
+      "variance": 1.713157894736842,
+      "std_dev": 1.3088765773505315,
+      "category_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 5,
+        "4": 5,
+        "5": 2
+      }
+    },
+    "abruptness": {
+      "mean": 3.85,
+      "min": 1.0,
+      "max": 5.0,
+      "variance": 2.4499999999999993,
+      "std_dev": 1.5652475842498526,
+      "category_counts": {
+        "1": 3,
+        "2": 2,
+        "3": 1,
+        "4": 3,
+        "5": 11
+      }
+    },
+    "interruption": {
+      "mean": 2.75,
+      "min": 1.0,
+      "max": 5.0,
+      "variance": 1.986842105263158,
+      "std_dev": 1.4095538674570611,
+      "category_counts": {
+        "1": 5,
+        "2": 4,
+        "3": 5,
+        "4": 3,
+        "5": 3
+      }
+    },
+    "presumed_purpose": [
+      "To see if we were paying attention — 13",
+      "To mark the time maybe — 03",
+      "An attention check. — 07",
+      "To make sure we were paying attention. — 03",
+      "The host used the crashing sound after saying something about a meltdown, I thought it was to add drama or impact and he was just being fun and using his soundboard. — 13",
+      "To grab my attention before an important point was made that could be asked later. — 03",
+      "change topics — 03",
+      "For this attention check question-set obviously. — 07",
+      "An audio wake-up call. — 07",
+      "Attention check. — 03",
+      "To signal transitions or key points — 07",
+      "for me i think it's an attention check but i know i did hear it two times or more. — 13",
+      "I have no idea — 07",
+      "to make it lively — 03",
+      "soud waves — 03",
+      "To ensure that participants are paying attention during the study. — 13",
+      "Make sure we are paying attention — 07",
+      "to emphasis cue — 13",
+      "I think the purpose of the sound was an attention check. — 07",
+      "The sound was likely used as a conversational cue or transition effect to make the discussion feel more natural and engaging, almost like a real podcast recording with pauses, reactions, or emphasis moments. — 07",
+      "a sound of an owl — 07"
+    ],
+    "elicited_reaction": [
+      "I noted it as a unique part unrelated to the podcast. — 13",
+      "I was confused. — 03",
+      "I assumed it was inserted as an attention check. It was noticeable and stood out. I can't think of any other reason it would be in there. — 07",
+      "I just assumed it was an attention check built into the study. — 03",
+      "I perked up and thought, \"Huh?\" and then was thinking he was playing with a soundboard for effect and I expected more but different sounds. — 13",
+      "I thought it was surprising and that maybe it was an attention check that was upcoming. — 03",
+      "i was confused because it sounded completely out of place and distrupted the flow of the interview — 03",
+      "Oh, there is the very obvious attention check, so that means I don't really have to do much but keep count of those because the \"attention questions\" will be Owl, 5x - and less about nuclear physics, which will be elementary school literacy level questions as are most of these alleged \"scientific academic\" studies we see around here that seem designed for junior high school level literacy or worse. — 07",
+      "Refocus and listen harder. — 07",
+      "The first time I heard the sound, for a moment, I thought this was occurring outside my window. Many people ride bikes in my neighborhood, so that is not an uncommon noise. — 03",
+      "I was confused at first. I thought it was an attention check — 07",
+      "I figured it was quite unprofessional to have this amount of noise interfere with such an interactive and an educative session. — 13",
+      "I was confused for a second and tried to figure out how it fit in with the podcast. Then I figured it had some ulterior motive. — 07",
+      "thoughtful — 03",
+      "It made me become keen, at first I could not identify the purpose. — 03",
+      "My initial reaction was surprise, I didn't expect to hear that sound, and afterwards thought it was bit funny and strange for that sound to be in the podcast. — 13",
+      "Just a little confused and then amused because I figured it was there to test if we were paying attention. — 07",
+      "The first time I heard it, it stood out as quite noticeable and slightly distracting because it sounded like a real-world accident rather than a typical podcast sound effect. — 13",
+      "I was really confused and it distracted me a bit. — 07",
+      "The first time I heard the sound, it caught my attention for a moment because it stood out from the normal conversation, but it also felt like a natural podcast transition or editing effect rather than something distracting. — 07"
+    ],
+    "acclimate_rationale": [
+      "I did not notice a change in the sound possibly because it was so spaced out. — 13",
+      "I just noticed it and what was being talked about. — 03",
+      "It sounded like pretty much the same thing to me each time. — 07",
+      "Just sounded like the same sound popping up — 03",
+      "The sound sounded identical all three times to my untrained ear. — 13",
+      "I thought it sounded the same throughout and had a slightly attention grabbing motivation in my mind. — 03",
+      "it became as expected predicable pattern instead of a surprising or jarring audio disruption — 03",
+      "I did try to take note as to if the call or stereophonics changed binaurally or directionally to prep for any potential bizarre edge case attention checks, otherwise I just laughed at how ridiculous it was. — 07",
+      "To me, it was as pronounced as the first time in all subsequent tooting. — 07",
+      "I thought the bicycle bell was the same volume and cadence throughout the whole podcast. — 03",
+      "I thought it was an attention check so I listened for how many times it happened — 07",
+      "remained stable maybe became more louder and lower at intervals but remained the same. — 13",
+      "The more I heard the sound, which was little more than 4 minutes apart, it confirm my thought that it was there for a specific reason. — 07",
+      "it was stable — 03",
+      "After the first round, I was not able to identify it's function then I became keen. Thereafrer i realised it's purpose. — 03",
+      "As the sounds continued throughout the podcast I started to expect it so I didn't really have as much of a reaction towards it. — 13",
+      "Just figured it was part of the survey — 07",
+      "Each time it appeared, it consistently reminded me of utensils dropping on the floor, and my interpretation of the sound did not really change over time. — 13",
+      "My perceptions of the sound changed. As I become more involved and focused on the information in the podcast, the sound was less distracting. — 07",
+      "The sound stayed about the same for me throughout the podcast because it was brief and blended naturally into the conversation without becoming distracting. — 07"
+    ]
+  },
+  "after": {
+    "num_participants": 23,
+    "pause_clicks": {
+      "mean": 1.2173913043478262,
+      "min": 0.0,
+      "max": 7.0,
+      "variance": 4.2687747035573125,
+      "std_dev": 2.0661013294505457
+    },
+    "backtrack_clicks": {
+      "mean": 1.0869565217391304,
+      "min": 0.0,
+      "max": 11.0,
+      "variance": 6.446640316205532,
+      "std_dev": 2.5390234965839786
+    },
+    "recall_count": {
+      "mean": 11.91304347826087,
+      "min": 3.0,
+      "max": 15.0,
+      "variance": 10.810276679841897,
+      "std_dev": 3.287898520307751
+    },
+    "recall_early": {
+      "mean": 0.7862608695652173,
+      "min": 0.2,
+      "max": 1.0,
+      "variance": 0.06606983794466405,
+      "std_dev": 0.2570405375513054
+    },
+    "recall_middle": {
+      "mean": 0.8142173913043477,
+      "min": 0.2,
+      "max": 1.0,
+      "variance": 0.047421541501976285,
+      "std_dev": 0.21776487664905075
+    },
+    "recall_late": {
+      "mean": 0.7782608695652175,
+      "min": 0.2,
+      "max": 1.0,
+      "variance": 0.08041501976284587,
+      "std_dev": 0.28357542164800864
+    },
+    "acclimate_trend": {
+      "mean": 2.1,
+      "min": 1.0,
+      "max": 3.0,
+      "variance": 0.19999999999999998,
+      "std_dev": 0.4472135954999579,
+      "category_counts": {
+        "1": 1,
+        "2": 16,
+        "3": 3
+      }
+    },
+    "recognizability": {
+      "mean": 4.05,
+      "min": 2.0,
+      "max": 5.0,
+      "variance": 1.1026315789473684,
+      "std_dev": 1.050062654772261,
+      "category_counts": {
+        "1": 0,
+        "2": 2,
+        "3": 4,
+        "4": 5,
+        "5": 9
+      }
+    },
+    "distraction": {
+      "mean": 2.35,
+      "min": 1.0,
+      "max": 5.0,
+      "variance": 1.6078947368421053,
+      "std_dev": 1.268027892769755,
+      "category_counts": {
+        "1": 6,
+        "2": 6,
+        "3": 5,
+        "4": 1,
+        "5": 2
+      }
+    },
+    "abruptness": {
+      "mean": 3.2,
+      "min": 1.0,
+      "max": 5.0,
+      "variance": 2.9052631578947365,
+      "std_dev": 1.7044832524535807,
+      "category_counts": {
+        "1": 5,
+        "2": 4,
+        "3": 0,
+        "4": 4,
+        "5": 7
+      }
+    },
+    "interruption": {
+      "mean": 1.95,
+      "min": 1.0,
+      "max": 5.0,
+      "variance": 1.4184210526315788,
+      "std_dev": 1.190974832912761,
+      "category_counts": {
+        "1": 10,
+        "2": 4,
+        "3": 4,
+        "4": 1,
+        "5": 1
+      }
+    },
+    "presumed_purpose": [
+      "To try to distract from what was being said. It also may have been to disrupt the memory of what was being said — 13",
+      "switching main topics>\\ — 03",
+      "To serve as an attention cue for the recall test — 07",
+      "Something like a hard hitting point or punchline. — 13",
+      "to keep our attention or create attention checks or possible breaks in the podcast — 13",
+      "To check attention toward the podcast — 07",
+      "I don't know — 03",
+      "As a sort of attention check — 13",
+      "It seemed to come on every time one of the hosts would introduce a common misconception about nuclear energy. I think it may have been meant to signal the beginning of a new area of discussion. — 07",
+      "It happened whenever the male co-host brought up a common belief or myth. — 03",
+      "sort of like an animal howl — 07",
+      "To see if I'm paying attention. — 07",
+      "a bird — 07",
+      "for key questions — 03",
+      "I think the purpose of the sound was to prevent participants from losing concentration while listening to the podcast. — 07",
+      "I believe it was done when a really important part was being said — 07",
+      "To identify when an important question has been asked, especially when asked by the female host. — 03",
+      "No idea but it scared my dog half to death when it played. — 07",
+      "To signify a topic that was a myth and that the podcasters would explain it was a myth. — 03",
+      "It seemed intended to signal a transition between topics or emphasize important points in the discussion. — 03"
+    ],
+    "elicited_reaction": [
+      "I wondered why it was there and what it was meant to do in the podcast. — 13",
+      "I looked at my computer to see if  anything was sending a notificaiton — 03",
+      "I was thinking it to be signaling for an important message being said on the podcast to listen carefully. — 07",
+      "It sounds goofy and dumb. It makes me not take the podcast seriously. — 13",
+      "it honestly startled me. wasnt expecting it. kind of an abrasive sound. — 13",
+      "I was confused and thought it was a noise outside. Once I heard it again I realized it came from the audio. — 07",
+      "\"what is that? why is it there, what is it indicating, am I supposed to do something like count them?\" — 03",
+      "I was slightly alarmed, but overall not that taken aback. — 13",
+      "My initial reaction was that it was meant to punctuate a commonly-head misconception about the dangers posed by nuclear power. As the podcast wore on, this assumption seemed to be proven correct. — 07",
+      "It made me pay closer attention. — 03",
+      "I thought it was kind of cringey but I ignored it at first and didn't think much until I heard it again. — 07",
+      "At first, I noticed it because it stood out from the podcast, and it made me think of an owl in the background. — 07",
+      "it was really random and useless for the podcast but I guess it grabs your attention — 07",
+      "i was first curious and then i starting to think what the sound represnt. — 03",
+      "The first time I heard it, I thought a notification had gone off on my device, but then I realised it was part of the podcast. — 07",
+      "M first thought is that was very weird and it made no sense — 07",
+      "I immediately understood that the sound wanted me to pay attention to the next set of answers, because an important uestion have been asked — 03",
+      "I immediately thought it was some sort of attention check. — 07",
+      "It made me pause my thoughts and for a second I though an ad might play. — 03",
+      "At the first encounter with this noise, I noticed that it sounded different from what was going on in the conversation between the hosts. In my opinion, it was some sort of deliberate sound intended to highlight something special, and when I encountered it again, it no longer seemed to distract me. — 03"
+    ],
+    "acclimate_rationale": [
+      "The sound didn't change for me. — 13",
+      "I just noticed it and did  not pit much thought in it. — 03",
+      "My perception of the sound remained stable because it continued to feel like the same brief alert tone each time it appeared, and I adjusted to it quickly. — 07",
+      "The sound stood the same volume each time. — 13",
+      "the first time i thought maybe it was just a part of the podcast but it's obvious its input is intentional. — 13",
+      "I started to expect that the sound would occur again. — 07",
+      "I had the same thought process every time — 03",
+      "It happened sparsely enough that I wasn't really expecting it to happen again. — 13",
+      "I didn't register it becoming louder or quieter at any point, but its volume may have changed depending on the scope of the misconception it was being played against. — 07",
+      "The sound felt attention drawing and important on purpose and that was true. — 03",
+      "All throughout I felt it was a stupid unnecessary noise, but it didn't take away much from the actual conversation being had. — 07",
+      "My perception stayed the same because each time I heard it, it still sounded like an owl hooting in the background. — 07",
+      "no it was fine, it still was random and kinda useless but I did not mind it at all. — 07",
+      "it was normal — 03",
+      "The sound remained the same throughout, very soft sound. — 07",
+      "I just got used to it — 07",
+      "I understood that, as it continues, it's a pointer to \"take note for the next set of responses.\" — 03",
+      "Initially, the sound was like that of an owl or bird. The second time it was more of a screeching sound. — 07",
+      "After I first heard it I began to expect it whenever they introduced information that they wanted to debunk. — 03",
+      "The noise became more noticeable as the podcast progressed since I noticed it more and more every time it occurred. Since the first time it happened, I expected it to occur since it was now a pattern, and thus it stood out from the conversation. — 03"
+    ]
+  },
+  "enclosing": {
+    "num_participants": 23,
+    "pause_clicks": {
+      "mean": 0.2608695652173913,
+      "min": 0.0,
+      "max": 3.0,
+      "variance": 0.47430830039525684,
+      "std_dev": 0.6887004431501819
+    },
+    "backtrack_clicks": {
+      "mean": 1.391304347826087,
+      "min": 0.0,
+      "max": 12.0,
+      "variance": 7.885375494071145,
+      "std_dev": 2.808091076527103
+    },
+    "recall_count": {
+      "mean": 11.304347826086957,
+      "min": 3.0,
+      "max": 15.0,
+      "variance": 10.130434782608695,
+      "std_dev": 3.182834394468034
+    },
+    "recall_early": {
+      "mean": 0.6956956521739133,
+      "min": 0.25,
+      "max": 1.0,
+      "variance": 0.06250794861660079,
+      "std_dev": 0.2500158967277897
+    },
+    "recall_middle": {
+      "mean": 0.784,
+      "min": 0.125,
+      "max": 1.0,
+      "variance": 0.05061,
+      "std_dev": 0.22496666419716502
+    },
+    "recall_late": {
+      "mean": 0.7543478260869566,
+      "min": 0.25,
+      "max": 1.0,
+      "variance": 0.05793478260869565,
+      "std_dev": 0.2406964532532535
+    },
+    "acclimate_trend": {
+      "mean": 2.090909090909091,
+      "min": 1.0,
+      "max": 3.0,
+      "variance": 0.37229437229437223,
+      "std_dev": 0.6101593007521661,
+      "category_counts": {
+        "1": 3,
+        "2": 14,
+        "3": 5
+      }
+    },
+    "recognizability": {
+      "mean": 4.090909090909091,
+      "min": 1.0,
+      "max": 5.0,
+      "variance": 0.9437229437229436,
+      "std_dev": 0.9714540358261649,
+      "category_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 3,
+        "4": 10,
+        "5": 8
+      }
+    },
+    "distraction": {
+      "mean": 3.3181818181818183,
+      "min": 1.0,
+      "max": 5.0,
+      "variance": 1.8463203463203464,
+      "std_dev": 1.3587937099944003,
+      "category_counts": {
+        "1": 2,
+        "2": 6,
+        "3": 2,
+        "4": 7,
+        "5": 5
+      }
+    },
+    "abruptness": {
+      "mean": 4.0,
+      "min": 1.0,
+      "max": 5.0,
+      "variance": 1.619047619047619,
+      "std_dev": 1.2724180205607036,
+      "category_counts": {
+        "1": 1,
+        "2": 3,
+        "3": 2,
+        "4": 5,
+        "5": 11
+      }
+    },
+    "interruption": {
+      "mean": 3.4545454545454546,
+      "min": 1.0,
+      "max": 5.0,
+      "variance": 1.7835497835497836,
+      "std_dev": 1.3354960814430656,
+      "category_counts": {
+        "1": 2,
+        "2": 4,
+        "3": 4,
+        "4": 6,
+        "5": 6
+      }
+    },
+    "presumed_purpose": [
+      "To accentuate the topic presently being discussed — 13",
+      "pots clanging together — 13",
+      "No idea. I'm guessing segments — 07",
+      "To test to see if I was listening intently. — 03",
+      "Display what radiation may sound like. — 07",
+      "it was like a bird of some sort. to see if we are listening and paying attention — 07",
+      "to keep you alert during the podcast — 03",
+      "To test attention. — 03",
+      "im not really sure. maybe a break in subject change — 03",
+      "To ring when one of the hosts was stating a common misconception/myth or bringing up a point to clarify — 03",
+      "To test for attention. — 03",
+      "keeping listener attention — 03",
+      "Refocus the listener during important moments/questions. — 03",
+      "attention check — 13",
+      "To start an answer for a question — 07",
+      "For being attentive — 13",
+      "To make sure I was paying attention — 03",
+      "Refocus the listener in case they were not paying attention — 07",
+      "To tell us a untruth about nuclear power. — 03",
+      "distraction? I'm unsure. — 13",
+      "To highlight new points that were going to be discussed by framing assumptions about 5G signals as questions that were going to be answered during the podcast. — 03",
+      "Either for this exact question or when they presented information that was unproven. — 07",
+      "I remember it happening during topic changes or when questions/further clarification was asked but it was more distracting and jarring than anything. — 13"
+    ],
+    "elicited_reaction": [
+      "I thought that it was odd and the first time I heard it I thought someone had just dropped a plate and some silverware. — 13",
+      "I wasn't sure if it was meant to be an attention check of sorts or what the overall relevance was. — 13",
+      "I wasn't sure if it was from teh podcast the first time I heard it. — 07",
+      "I was confused as it did not match the discussion or the topic that was being discussed. — 03",
+      "I thought it was a microphone issue. — 07",
+      "interesting them to add this but it wakes you up and gets your attention as well — 07",
+      "I just became a bit alert because that sound reminds u of so many memories and i guess I had not listened to the bicycle ringing sound in a long time — 03",
+      "I thought maybe it was noting something important was being said. — 03",
+      "I was mildly startled but not surprised. It caught my attention. — 03",
+      "I was confused and not sure if it was being used as a transition or something else. — 03",
+      "The sound makes me think of a quiet machine running in the background, like a refrigerator, air conditioner, or some kind of electronic equipment. It also gives a calm futuristic atmosphere, similar to sounds you might hear in a laboratory or sci-fi movie scene. — 03",
+      "I thought it was a notification on my computer briefly, but realized it was coming from the recording after the third or fourth ring. — 03",
+      "confused on why that was in a podcast — 13",
+      "The first time i heard the sound it caught me off guard because i wasn't expecting non-verbal effects in a science podcast. — 07",
+      "I thought  its for attentiom — 13",
+      "I was surprised and confused. I thought it was an attention check, but there was nothing on my screen. — 03",
+      "I was thrown off - I wondered if the sound was coming from the podcast or from somewhere else, and I also wondered briefly if it was intended to be in the podcast, or if it was added by researchers for this survey. It did refocus my attention back on the podcast though, even though I briefly was considering the origin of the noise rather than the words of the podcast. — 07",
+      "I figured I was about to hear something significant. — 03",
+      "I though eww gross, a sensory nightmare — 13",
+      "I was a bit confused and doubted for a moment whether the sound was truly coming from my laptop or not. — 03",
+      "It was jarring and disruptive. — 07",
+      "It was jarring and distracting, I at first thought it came from somewhere in my environment until I heard it again later in the episode. — 13"
+    ],
+    "acclimate_rationale": [
+      "When I heard it again and again, I realized that it must be deliberate. — 13",
+      "It was a very distracting noise. — 13",
+      "The sound didn't fluctuate in volume. — 07",
+      "At first, it seemed to stick out like a sore thumb, then it got less in your face. — 03",
+      "It was the same sound throughout the clip. — 07",
+      "it become more then it went on but i dont know if it keeps your attention as well as it went on but that is what i think about it — 07",
+      "the sounds remained stable as i recall it did not pitch higher or lower it was moderate stable throughout the podcast and in these snippets — 03",
+      "It started to seem less like it was highlighting something and more like it was there just to see if I heard it and was paying attention. — 03",
+      "I continued to pay it a slight amount of attention when it rang. After the second time, I assumed that it had to be part of what the research survey was testing for while participants were supposed to be paying attention during the podcast, then I quickly realized it only rang when the host was bringing up a pop culture myth or common misconception for the guest to debunk. — 03",
+      "I think the sound remained the same throughout. — 03",
+      "Remained stable throughout. The sound stayed fairly consistent to me during the podcast. I continued to notice it as a soft background humming noise that created a slightly futuristic and mechanical atmosphere without becoming distracting. — 03",
+      "I might be wrong but whenever the male host asked important questions it would ding. I could be imagining it but that was the pattern that I picked up. I noticed it never overlapped with the speakers. — 03",
+      "it sounded the same — 13",
+      "Once I recognized the sound's purpose as a transition cue, my perception of it stayed the same each time it played. — 07",
+      "i tout its for attention and it was same all the time — 13",
+      "I became less surprised by it. — 03",
+      "My perceptions of the sound stayed the same, and I recognized and noted it each time it appeared. I perhaps thought about its significance less each time, but it was equally prominent during each occurrance. — 07",
+      "I found myself waiting for the sound. — 03",
+      "Each sound happened far enough apart for my guard to lower in between them. — 13",
+      "The sound seemed to highlight an important question or claim made within the discussion. For that reason, I was attentive in listening to whether the sound would reappear later in the podcast. — 03",
+      "It seemed like whatever was stated in between the sound was a conspiracy theory. — 07",
+      "I've listened to podcasts that have transitional audio clips to signify they're switching to a different topic or something similar but usually its not as sharp or jarring of a sound. — 13"
+    ]
+  },
+  "concurrent": {
+    "num_participants": 23,
+    "pause_clicks": {
+      "mean": 0.4782608695652174,
+      "min": 0.0,
+      "max": 2.0,
+      "variance": 0.4426877470355732,
+      "std_dev": 0.6653478391304605
+    },
+    "backtrack_clicks": {
+      "mean": 1.2608695652173914,
+      "min": 0.0,
+      "max": 15.0,
+      "variance": 11.474308300395261,
+      "std_dev": 3.3873748390745395
+    },
+    "recall_count": {
+      "mean": 10.869565217391305,
+      "min": 2.0,
+      "max": 15.0,
+      "variance": 19.027667984189723,
+      "std_dev": 4.362071524423886
+    },
+    "recall_early": {
+      "mean": 0.7920434782608695,
+      "min": 0.2,
+      "max": 1.0,
+      "variance": 0.06698786166007903,
+      "std_dev": 0.2588201337996699
+    },
+    "recall_middle": {
+      "mean": 0.6825652173913044,
+      "min": 0.0,
+      "max": 1.0,
+      "variance": 0.1124450750988142,
+      "std_dev": 0.3353283094205054
+    },
+    "recall_late": {
+      "mean": 0.7304347826086957,
+      "min": 0.0,
+      "max": 1.0,
+      "variance": 0.10130434782608697,
+      "std_dev": 0.3182834394468034
+    },
+    "acclimate_trend": {
+      "mean": 2.0454545454545454,
+      "min": 1.0,
+      "max": 3.0,
+      "variance": 0.42640692640692646,
+      "std_dev": 0.6529984122545218,
+      "category_counts": {
+        "1": 4,
+        "2": 13,
+        "3": 5
+      }
+    },
+    "recognizability": {
+      "mean": 3.8636363636363638,
+      "min": 1.0,
+      "max": 5.0,
+      "variance": 1.551948051948052,
+      "std_dev": 1.245772070624499,
+      "category_counts": {
+        "1": 2,
+        "2": 1,
+        "3": 3,
+        "4": 8,
+        "5": 8
+      }
+    },
+    "distraction": {
+      "mean": 3.3636363636363638,
+      "min": 1.0,
+      "max": 5.0,
+      "variance": 1.766233766233766,
+      "std_dev": 1.328997278489977,
+      "category_counts": {
+        "1": 2,
+        "2": 4,
+        "3": 6,
+        "4": 4,
+        "5": 6
+      }
+    },
+    "abruptness": {
+      "mean": 4.045454545454546,
+      "min": 1.0,
+      "max": 5.0,
+      "variance": 1.5692640692640691,
+      "std_dev": 1.2527027058580456,
+      "category_counts": {
+        "1": 2,
+        "2": 0,
+        "3": 4,
+        "4": 5,
+        "5": 11
+      }
+    },
+    "interruption": {
+      "mean": 3.1818181818181817,
+      "min": 1.0,
+      "max": 5.0,
+      "variance": 2.2510822510822512,
+      "std_dev": 1.500360706990906,
+      "category_counts": {
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "5": 6
+      }
+    },
+    "presumed_purpose": [
+      "to help people to put more concentration — 07",
+      "I have no clue and I do not care. Maybe to force focus attention becuase the topic itself is so boring. — 07",
+      "Not sure — 07",
+      "attention checks — 13",
+      "emphasize a key point — 07",
+      "Maybe an attention check — 13",
+      "The sound seemed intended to maintain listener attention and signal transitions or emphasis points within the podcast. — 03",
+      "To highlight either important or false information. — 07",
+      "attention check point — 07",
+      "Maybe to see if you are paying attention — 13",
+      "I think the purpose of the sound was to confirm my attention to the podcast. — 07",
+      "To focus on the clanks — 13",
+      "to break up dense information — 13",
+      "possibly to test how audio affects perception, concentration, or responses — 13",
+      "attention check — 03",
+      "Assuming that it falls in line with measuring recall, it was to see if people were really paying attention. It was a ringing bell, it happened somewhere in the 6 minute range, the 9 minute range, the 13 minute range, and I *think* the 16 minute range? It could have simply been a reminder to listen though, I don't know. — 03",
+      "It was likely used as an audio cue or transition marker to maintain attention, emphasize an important point, or signal a shift between major sections of the podcast. — 13",
+      "To keep my attention and to make sure I am paying attention, although it was a bit distracting — 13",
+      "For turn-taking — 03",
+      "To keep the listener thoughts on the podcast — 07",
+      "To make sure you are paying attention — 03",
+      "To keep me alert. — 07"
+    ],
+    "elicited_reaction": [
+      "I tried to concentrate more in the topic of the conversation. — 07",
+      "It was just annoying,first time could have been an error, after that it was just more annoying. I don't really care why you did it. You haven't changed my mind on GMO. — 07",
+      "I was confused. — 07",
+      "i was startled — 13",
+      "I felt slightly surprised — 07",
+      "I thought, \"That's weird, why do they have that sound?\" — 13",
+      "I thought that it meant that this was an important part of the podcast discussing vital information. — 03",
+      "I definitely thought it was intentional, there wouldn't be any other reason to have an animal call in this situation. — 07",
+      "I thought somethng went wrong with my audio — 07",
+      "I was confused like what is happening back there. — 13",
+      "I was surprised and a bit scared at first — 07",
+      "There was a distortion in the audio, then the clank, and I immediately knew this was an AI generated podcast - no podcaster allows that to happen or stay in the audio in editing — 13",
+      "my first reaction was really confusion i thought its the utensil has fallen — 13",
+      "The first time I heard the sound, I noticed it briefly as an unexpected interruption and wondered whether it was part of the podcast or just background noise, but it didn't seem to change the main information being discussed. — 13",
+      "that was strange — 03",
+      "The first time I went \"well here is some sort of attention check\" the third time it happened... I went \"shit I have not been paying as close of attention as I could have possibly been. I do have autism and ADHD though, so who is to say how much I could possibly pay attention. — 03",
+      "My first reaction was that it sounded like a professional science podcast, but the discussion about radiation and health risks also created a slight sense of concern and curiosity because the speakers sounded very confident and serious. — 13",
+      "when I first heard it I started to wonder if it was part of the podcast or something going on where they were podcasting. After the second time and so on I realized it was not and probably an added in sound . — 13",
+      "It sounded like a bell and I thought that it symbolizes turn taking — 03",
+      "I was wondering where the sound was coming from even making me pause it. — 07",
+      "It reminded me of when I wil a child riding my bike and ringing the bell constantly. — 03",
+      "I was distracted — 07"
+    ],
+    "acclimate_rationale": [
+      "According to my understanding it was remain stable for all the time. — 07",
+      "Probably did not change, just some annoying sound interupting the dialoge.Probably there for some reaons but frankly I do not care what it is. — 07",
+      "Stayed the same. — 07",
+      "once i heard it the first time i was expecting it so it wasn't as jarring — 13",
+      "it broke the flow of the conversation and made me pay closer attention — 07",
+      "I'm not positive that the volume of the sound didn't change, but I don't remember it changing — 13",
+      "The sound remained the same throughout the podcast, but the more I heard it the less I paid attention to it. — 03",
+      "After hearing it multiple times i felt maybe it was trying to highlight a set of information that i need to be aware of whether it is accurate or misinformation. — 07",
+      "Yes the next times it wasn't as unexpected and shocking — 07",
+      "It happened more frequently it felt like or maybe i just noticed it more and more. — 13",
+      "Since i heard it the first time, it never bothered me the second time, because i got used to the sound. — 07",
+      "I knew it was going to keep happening after the 2nd time — 13",
+      "it faded away slowly — 13",
+      "As the sound re occurred, my perception of it stayed fairly consistent. I continued to interpret it as a brief object falling or impact type noise, without it becoming noticeably stronger or weaker in its effect. — 13",
+      "i was use to it being in the podcast after the first time — 03",
+      "Perception did not change. When the 12th minute came around and it had not happened again I knew it was not a consistent interval, because it happened in the 6th and 9th minute, but when it did come around again, my perception of it did not change. — 03",
+      "The sound consistently felt like a calm, documentary-style science discussion throughout the podcast, and my impression of it as an informative but somewhat cautionary conversation did not really change over time. — 13",
+      "It seemed to catch my attention at first but the more times I heard it I tried to tune it out. It was a bit of a distraction while trying to focus and listen to the podcasters. — 13",
+      "No because it remained the same — 03",
+      "It felt like it was coming closer and closer. — 07",
+      "The more I heard it the more I remembered the sound . — 03",
+      "The sound remained stable throughout. — 07"
+    ]
+  },
+  "debrief_immediate_reaction": [
+    "I would probably pay closer attention.",
+    "I'd pay extra attention to the context surrounding it.",
+    "It's a fine idea. I woudn't really trust it if I heard it in a podcast though. Assuming the podcast itself is adding the sound, you'd have to trust they are accurate on what is labelled misinformation.",
+    "I would wonder if it was AI generated",
+    "I would be confused.",
+    "I will try to concentrate more in the sound and try to understand the main theme.",
+    "I'd react with mild annoyance if it was a regular thing.",
+    "I would be confused about why it was added.",
+    "I would be confused.",
+    "I would be very annoyed.",
+    "You still haven't explained its exzct meaning fully. Maybe it is intedned as a clue to false einformation or to focus attention one way ro another but to me it was just annoyimg and irrelevant.",
+    "It would make me think about if the podcast is accurate and making sure that they have accurate information.",
+    "strange to honest. i never heard anything like but for this i understand way",
+    "it would have no effect on me i thought it was completely normal if I'm listening to a podcast this sound will keep me attentive, but it would be weird if i heart his sounds while listening to a video podast.",
+    "I would expect one my more lighthearted podcasters to play it when they were talking about falling or a crash.",
+    "I would be annoyed by it.",
+    "I'd be suspicious about the podcast.",
+    "I DONT THINK any differently.",
+    "Now that I know what it means, I'd probably just register it as a built in signal and keep listening without reacting much.",
+    "I would probably be more interested in fact checking the information.",
+    "I don't know. I rather the sound was taken out",
+    "i would associate the sound with inaccuracy",
+    "i would appreciate the alert because it instantly primes me to question the statement being made",
+    "I'd just probably not eve notice it or assume the podcast editor was doing a whack sound bite bit or just straight screwed up. And then I'd continue ignoring it unless it was persistent and layering over speech or otherwise affecting the audio for usability.",
+    "I would be surprised",
+    "I'd be more aware of falsehoods,",
+    "I would not understand it, and process it as random",
+    "If the podcast was in a similar format as this one - where a designated speaker is bringing up points for an expert guest to clarify - I think it would be great. However, if it was more of a debate style podcast, or one that verges into theoretical/unproven theories, then I would think of the ring as being more of someone's judgement call than a factually misinformation sound.",
+    "i would know the significance behind the meaning of the audio break and why it was important to the study in the first place.",
+    "I would definitley check the comments to see if anyone else had pointed it out. This sound would be very unusual in the podcasts that I typically listen to.",
+    "I would pay more attention to claims made",
+    "I think I would focus more on what was being said around the time the sound occured.",
+    "I think I would pay special attention.",
+    "I would think it was weird and keep listening",
+    "I would think it meant they were discussing important information.",
+    "I would probably become more cautious and pay closer attention to the information being discussed after hearing the sound. It would make me question the accuracy of the segment and encourage me to think more critically instead of accepting the statements immediately",
+    "I would think some thing was wrong with my audio.",
+    "would not have reacted in my scared way",
+    "I would be distracted and a little concerned.",
+    "I would wonder why it was there, and maybe assume it's a on-screen note added to the video form of the podcast.",
+    "It would be annoying.",
+    "I might find it a little distracting, especially if I didn't know what it was meant to signify.",
+    "It would help me passively sort information into science/factual and rumors/beliefs",
+    "I wouldn't care much and would look past it all the same if the actual conversation was good enough.",
+    "Well it will actually feel naturally, because listening to it on here kind of made me got used to it.",
+    "I would stop listening entirely - if one part is misleading or inaccurate, why would I listen to more?",
+    "it would be distracting and ultimately diminish the podcast experience for me.",
+    "it will be more of a confusion at first",
+    "If I heard that sound in a regular podcast, I would think it was something falling or hitting a surface. I would briefly notice it, then continue focusing on the podcast content.",
+    "I would pay closer attention and treat it as a warning to fact check the information.",
+    "continue listening",
+    "I would be very, very confused and might stop listening.",
+    "nothing just randomness",
+    "informed",
+    "Very positive",
+    "Positive, after knowing the purpose of the sound, I became unbothered.",
+    "My reaction is neutral",
+    "I would be a bit confused and hesitant to keep listening to my regular podcast.",
+    "same its wierd",
+    "I'd understand its purpose, but I'd be annoyed.",
+    "I would say \"wtf is that?\"... I wear open back headphones, which provide for a VERY realistic sound stage, so it would sound like someone was passing me on the boardwalk on a cruiser bicycle, which is not possible with where I live. I would be confused how it remained in the edit.",
+    "no i wont",
+    "I would probably become more cautious and pay closer attention to the accuracy of the information being presented, especially if the topic involved science or health claims.",
+    "This could be handy for knowing which podcasts I no longer want to listen to.",
+    "I would just take it as a quiet signal to pay closer attention to what is being said next.",
+    "I would just expect it to happen",
+    "I would note that the future information presented may be misleading.",
+    "I would probably think I was hearing things. Then I would think of this podcast.",
+    "interesting, it would lead me to do more research",
+    "I would feel the same and be somewhat annoyed by distracting my focus when trying to listen.",
+    "If I heard it, I would pause the audios",
+    "I will only pay attention further, considering that the podcats was about a real life important discussion",
+    "I would remember that this sound is a warning that the current claim being made may be false and is a statement that will be discussed.",
+    "I think I would go back to listen to it to see if I heard it or not.",
+    "shocked",
+    "I would not listen to that podcast anymore.",
+    "Now that I know what it means, I'd probably pay closer attention whenever I hear it and become more cautious about what's being said next.",
+    "To be honest I would not enjoy to keep hearing that sound during a podcast. It just drifts my mind elsewhere",
+    "I would be very confused and wonder if it is signaling any misinformation.",
+    "I would probably pause and pay more attention to what was being said instead of fully trusting it right away. It would make me want to double-check the information later.",
+    "If I got an auditory cue before an inaccurate statement I would probably learn a lot more as I would then use that incorrect statement to look for the true/correct information.",
+    "I would be amazed.",
+    "I would associate the sound to information being a myth and that it would then be debunked.",
+    "I would be more careful and pay attention to what was being said after the noise. In this case, the noise would serve as an indicator that one needs to be critical about the statements that were made."
+  ],
+  "debrief_downstream_behavior": [
+    "I would do more research.",
+    "Looking up that information further on my own.",
+    "I would like forget that's what the sound meant.",
+    "I would do my own research and stop listening.",
+    "I would pay attention to the subject matter discussed.",
+    "Increasing my concentration and understand more clearly.",
+    "I'd probably stop listening to that podcast and move on to something else. There are plenty of podcasts and audiobooks to choose from. There's no reason to put up with that.",
+    "I would replay it to confirm, then proceed to ask others about it.",
+    "It would annoy me, honestly.  There are better ways to indicate that.",
+    "Take everything with a grain of salt.",
+    "None, a clue to misinformation can  itself be misinformation . What I am not sure of I will look up.",
+    "I would look up the information to try to get accurate information and I may stop listening to the podcast due to misinformation",
+    "why is it even in here and im listening to it",
+    "I would act normal.",
+    "Nothing at all.",
+    "Listening more critically.",
+    "I'd confirm whether the warning was true or not, and possibly stop listening altogether.",
+    "nothing",
+    "I would pause for a moment to think about what was said and consider whether the information I just heard might be unreliable.",
+    "I would immediately open a google page and begin to independently research it.",
+    "You can just mention normally that it's misinformation",
+    "do some research",
+    "i would pause the episode to look up credible sources and check the facts myself",
+    "Probably try to find a way to prevent, disable or turn off the nanny bots, because I am a full grown adult and don't live in child-world anymore where I need some lying liberal Karen interjecting their opinions into my media selections.",
+    "nothing",
+    "I would not listen to that podcast any longer.",
+    "If I knew it was a misinformation warning, I would do separate fact-checking",
+    "Simply to pay closer attention to what the speaker(s) are saying.",
+    "i would want to note what the factual statement made was and test the authenticity of the statement.",
+    "I would probably disregard the information or not hold as much weight to it.",
+    "I would probably fact check what I was hearing",
+    "I would like to look up the info and figure out the correct answer.",
+    "I think I'd be prepared to look more critical at the upcoming segment.",
+    "look up the information",
+    "None.",
+    "I would likely fact-check the claims online or compare them with other reliable sources before believing or sharing the information. Depending on the topic, I might also continue listening more carefully to understand why the warning appeared.",
+    "Restart or turn off the video and switch to something else.",
+    "none",
+    "I wouldn't really care that much.",
+    "I wouldn't take one, it wasn't really distracting enough to warrant any follow-up.",
+    "I would try and keep my volume down.",
+    "I would make a point of listening more alertly.",
+    "I would listen more closely to what came after the sounds and if I believed that rumor I would likely either change my beliefs or do more research into it.",
+    "None, I would not make any other actions.",
+    "Honestly, I would probably pay closer attention and verify information more carefully before believing or sharing it. I'd likely check reliable sources, compare different viewpoints, and be more cautious about posts or messages that seem misleading or exaggerated.",
+    "I would stop listening entirely",
+    "my follow up actions would be to verify information for myself and know what to believe and how to react.",
+    "all about GMO foods growing's",
+    "I would treat the information more cautiously and not assume it is accurate right away. If needed, I would look for reliable sources to verify the claims before accepting or sharing them.",
+    "I would pause and look up the information from a trusted source before believing or sharing it.",
+    "do research to verify",
+    "None.",
+    "nothing",
+    "comment ideas",
+    "none",
+    "I would immediately look for verification maybe through searches or AI.",
+    "Nothing",
+    "I would potentially stop listening to the podcast and may not stop listening to their podcasts altogether.",
+    "no thanks",
+    "I'd pay attention, knowing what I'm about to hear is false.",
+    "There would not be any really... I might click off of the video, but honestly that is pretty unlikely too, because when someone is presenting false information as fact... I like to listen to their whole speech.",
+    "ill be more alert and pay more attention.",
+    "I would likely fact-check the claim by searching for reliable scientific sources or comparing the information with trusted health organizations before accepting it as true.",
+    "I would question if I want to support a podcast that gives misleading information.",
+    "I would pause and fact-check the claim before sharing or acting on it.",
+    "I would not care and check it out for myself",
+    "I would pay more attention to the following words of the podcast, and perhaps fact check them in real time.",
+    "Probably Google them to learn more.",
+    "fact check for sure.",
+    "Check on how I am speaking",
+    "It's okay, I completely understand",
+    "To listen carefully to the explanation following the claim and to do my own research and read studies associated with the claim.",
+    "Probably pause just to be sure what my ears heard",
+    "I would not listen to the podcast anymore.",
+    "I'd slow down and think more critically about the information, and maybe pause or fact-check if something sounds questionable.",
+    "I would probably leave a review mentioning the sound is pretty distracting.",
+    "I would rewind and research the correlating information.",
+    "I would probably fact-check the claim online or compare it with another trusted source before believing or sharing it.",
+    "I honestly would be less interested in listening to the podcast as even if I do further research misinformation can be difficult to unlearn, especially if given the comfort of phrases like 'research shows' and '*reputable source* states'",
+    "I would be curious to hear what the debunked information is.",
+    "In such a case, I would most likely check the validity of the information through credible sources or cross-check the same with information available elsewhere, such as podcasts, articles, or any other experts. This could depend on the subject matter at hand, but in some cases, I may have to rewind that part of the podcast to get an understanding of the question posed."
+  ],
+  "stats_rationale": [
+    "I wanted to take a mental note",
+    "I try to understand more and clear the concept.",
+    "I had to use the bathroom really quick!",
+    "I wanted to ensure that I was understanding what was said....",
+    "I wanted to hear again what was said at the end of the podcast.",
+    "I paused because the podcast shared a lot of scientific information discussing GMO digestion and Bt corn. I wanted to make sure I understood the information before proceeding.",
+    "I did not rewind the laptop went to sleep so i just clicked it and it thought i went to another window",
+    "to use the bathroom",
+    "I missed one point that was made.",
+    "Got distracted and missed what was said",
+    "my computer locked while I was listening making it pause",
+    "I wanted to focus and process on what I had just heard so far.",
+    "I wanted to make sure that I understood what was being said.  I needed a few more seconds to understand it.",
+    "Interuptions",
+    "I had to help my daughter do something",
+    "The first three times were in one spot, to make sure I was understanding a particular bit of information correctly. The last two times were because I could not clearly hear a particular word the male host was saying.",
+    "i had to go to another monitor to respond to an email",
+    "My laptop screen went to sleep because I had not touched it",
+    "I wanted to understand the difference in reactor types better.",
+    "I paused briefly to process some of the technical information and ensure I understood the details being discussed.",
+    "to catch a complex explanation",
+    "I wanted to hear the differences again.",
+    "relisten to what I was unsure of",
+    "I was talking to my brother about taking him home later.",
+    "Near the end I rewound because I didn't catch the beginning of the response to one of the questions. Around the part where they were talking about the \"IKEAfication\" I think.",
+    "I had a hard time understanding a line about frequencies.",
+    "I paused because I needed to care for my son and did not want to keep listening distracted.",
+    "I paused and backtracked  so many times because of network issues. Some parts of the podcast was not clear and I needed to hear what was said clearly.",
+    "I had to pee",
+    "I heard a familiar phrase thats why i paused and rewinded.",
+    "My husband came into the room and I paused it to make sure I didn't miss anything.",
+    "wanted to understand a point more",
+    "Wanted to digest the information",
+    "To get a point that I had missed",
+    "I paused to listen to a noise in my home and I backtracked twice because I felt I missed important information.",
+    "my computer went to sleep while i was listening and it paused the podcast",
+    "Someone walked into the room needing my attention.",
+    "I think I just paused the 1 time to make sure I was really focused on what they were saying.",
+    "pause was because someone walked down the hallway towards my office. They did not actually need my attention but I thought they might. The backtrack was because I nearly entirely spaced out right at the end, and I wanted to go back to make sure my recollection was as good as possible.",
+    "I paused because my dog barked and needed some water added to her bowl.",
+    "I paused and rewound the recording primarily to better understand a complex point that was made and to note it down.",
+    "I thought I misheard or didn't hear something clearly.",
+    "To get a better understanding of what I felt were key points like the summary toward the end of the podcast",
+    "I missed the details on how long the mice were exposed for.",
+    "I backtracked once because I wanted to be clear about what the girl was saying about the fuel rods. I paused once to use the restroom and once to grab my drink from the cooler.",
+    "To get some point well",
+    "I found the podcast interesting, as it relates to what my family and I eat and consume every day. It is important to be sure of what we are being made to consume and understand how safe it is.",
+    "To get better understanding of the podcast",
+    "I was interupted by outside noises unfortunately.",
+    "To get the information right",
+    "I paused one time to get up and grab something to snack on and to let my dog inside.",
+    "It was mostly just to make sure I heard the information correctly and I paused to sit and process the information before continuing.",
+    "I paused occasionally to process some of the technical explanations and remember details about reactor safety, waste storage, and fuel enrichment."
+  ],
+  "task_feedback": [
+    "None.",
+    "And speaking of putting up with things, if those weren't AI generated voices they certainly sounded like they were. It's not a podcast I'd listen to for that reason, it just doesn't sound right or natural.",
+    "I hope my answers help to further your research. Thank you!",
+    "This task was actually one of the better ones I've done.    You seem to have your stuff together.",
+    "none",
+    "It was interesting",
+    "I still don't understand the quiet reasoning behind this study but you guys know better anyways enjoyed the study thankyou.",
+    "I had a great deal of anxiety answering the questions. I paid attention but I didn't know the answers to some of those questions and I was terrified they were attention checks after investing all that time listening.",
+    "I found the task straightforward and well structured, but a bit more guidance about the purpose of each section could make the flow feel smoother.",
+    "Everything went well, no issues or suggestions that I can think of.",
+    "All good",
+    "the study was excellent but the sound could be alightly more distinctive to avoid blending in",
+    "Nah, you do you, boo.",
+    "I liked this study and the information presented about nuclear energy. I already was knowledgeable because I have a background in nuclear chemistry and weaponry, but I think this could be beneficial for others to hear who aren't as familiar and view nuclear energy as a terror.",
+    "now im wondering how accurate what i just learned was and what studies are being done about radiation in phones and 5g networks.",
+    "The study was interesting and the sound cue was subtle enough to feel natural during the podcast. The instructions were clear overall, though it could help to include a slightly shorter survey section to make the experience feel smoother.",
+    "it was very technical and difficult to understand",
+    "nah",
+    "Interesting study, I enjoyed the podcast listening segment and learned a lot. Definitely changed my perception from complete indifference. Thanks for the opportunity.",
+    "Thank you!",
+    "fair",
+    "The task was clear, but it would help if the warning sound was explained a little earlier.",
+    "Nothing really. The questions were way harder than I expected having to answer, haha. I was listening closely and taking notes!",
+    "The study was clear and well structured. Instructions were easy to follow and the task was generally smooth to complete.",
+    "It seems like the podcast 'voices' were AI (apologies if not). There were some words that were  warped-sounding/clipped and made me focus on that aspect, rather than anything else, for a few seconds when each appeared...",
+    "no thanks",
+    "Easy to listen to, learned something new.",
+    "Very interesting and relaxing study. Thank you!",
+    "non really.... cant really improve on a well designed study",
+    "The tasks involved a subject that I myself am interested in so I enjoyed a majority of it, the podcasters I listened to were hard to stomach as they spoke way to slow for me",
+    "none at all",
+    "The study was interesting and the warning sound fit naturally into the podcast format, although making the warning slightly more distinct could help listeners recognize it more clearly.",
+    "The survey was so interesting and so educational, and I would love to participate in more of this. Thank you!",
+    "I thought it was well done",
+    "It was thought provoking. I enjoyed it.",
+    "no this was engaging and I enjoyed it",
+    "It was an interesting study. The sound cue was noticeable and made me more alert while listening.",
+    "The study was interesting and easy to follow.",
+    "No issues and everything was clear.",
+    "The research was interesting, and the podcast was very natural, making the experiment more realistic. It may be recommended to make the sound of the warning sign slightly more clear, as at the beginning it mixed with the podcast and could be perceived as a transition sound effect."
+  ]
+}

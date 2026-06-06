@@ -1,0 +1,1348 @@
+{
+  "median_completion_time": "6m 3s",
+  "age_counts": {
+    "18-24": 18,
+    "25-34": 41,
+    "35-44": 48,
+    "45-54": 24,
+    "55-64": 8,
+    "65+": 6
+  },
+  "gender_counts": {
+    "Female": 79,
+    "Male": 61,
+    "Non-Binary": 4,
+    "Unspecified": 1
+  },
+  "native_language_counts": {
+    "English": 135,
+    "(missing)": 3,
+    "Urdu": 2,
+    "Cantonese": 1,
+    "Swahili": 1,
+    "Spanish": 1,
+    "Tagalog": 1,
+    "French": 1
+  },
+  "sound_cues": {
+    "cue_01": {
+      "num_participants": 10,
+      "recognizability": {
+        "mean": 4.5,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.6111111111111112,
+        "std_dev": 1.2692955176439846,
+        "category_counts": {
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 1,
+          "5": 8
+        }
+      },
+      "distraction": {
+        "mean": 3.7,
+        "min": 3.0,
+        "max": 5.0,
+        "variance": 0.6777777777777777,
+        "std_dev": 0.8232726023485646,
+        "category_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 5,
+          "4": 3,
+          "5": 2
+        }
+      },
+      "abruptness": {
+        "mean": 3.4,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 2.933333333333334,
+        "std_dev": 1.7126976771553508,
+        "category_counts": {
+          "1": 2,
+          "2": 2,
+          "3": 0,
+          "4": 2,
+          "5": 4
+        }
+      },
+      "interruption": {
+        "mean": 2.8,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.9555555555555557,
+        "std_dev": 1.3984117975602022,
+        "category_counts": {
+          "1": 2,
+          "2": 3,
+          "3": 1,
+          "4": 3,
+          "5": 1
+        }
+      },
+      "conceptual_mapping_responses": [
+        "It reminds me of a whistle doing a football game.",
+        "The sound appears to be a whistle. Like a whistle a coach may use in sports or a teacher in gym class.",
+        "the sound remind me of a podcast or being in a classroom where the professor is teaching on the subject.  The whistle was very noticable and reminded me of a football game",
+        "Sounds like a referee's whistle, which usually indicates a foul or an infraction of some sort, and usually a stoppage of play.",
+        "The sound reminds me exactly of a referee whistle during sports. It sounds exactly like that real-world use case and situation. I associate it mainly with sports, but potentially with life guards as well.",
+        "whistle, reminds me of middle school gym class",
+        "its a whistle sound that reminds me of a sports game call like a foul or flag.",
+        "The whistle sounded like it was supposed to end a point.  It was oddly placed",
+        "Sound like decision makers, either scientist or researchers discussing elements from different scientific things.",
+        "the sound reminds me of a whistle. i think of track and field days when our coaches would use the whistles non stop for various reasons"
+      ],
+      "elicited_reaction_responses": [
+        "I was surprised and thought about why it was included in this conversation.",
+        "I was mostly startled by the sound. It didn't really feel like it belonged a single time and, honestly, I kept being afraid of the next time it'd happen fearing it would trigger a headache. It's not very pleasant.",
+        "The sound if you are refering to the whistle it made me think that something important was just said or is about to be said and I sould be paying attention to that portion of the audio.  Again it reminded me of a football game.  When the whistle is blown that usually menas something wrong has happened",
+        "Well, I know this experiment is about sound cues in speech, but I thought it would be the sounds we make during conversation to indicate approval/disapproval, or a simple acknowledgement that someone is listening.  The whistle caught me off guard, and I'm not sure what that was supposed to indicate in the middle of the dialogue.",
+        "It seemed out of place and took away from the conversations. It was this way for each of the three talks, and a whistle isn't something you'd expect to hear going off constantly in those situations.",
+        "I didn't have a reaction. I simply recognized the sound.",
+        "i honestly started laughing.",
+        "I was very confused by what it was all about.  I didnt understand the point of the whistle blowing",
+        "This a conversation between two experts and she does a great job guiding the conversation and explaining the definition of what it is shes talking about.",
+        "it felt out of place in a conversation about energy, and radio waves. it was jarring the first time i heard it."
+      ],
+      "task_feedback_responses": [
+        "none",
+        "none at this time thank you for the study",
+        "If anything, I suggest a variety of more sounds. Another idea is to have the sounds be somewhat ambiguous. Somebody might discern it to be something different compared to somebody else.",
+        "maybe have the snippets shorter?"
+      ]
+    },
+    "cue_02": {
+      "num_participants": 10,
+      "recognizability": {
+        "mean": 4.9,
+        "min": 4.0,
+        "max": 5.0,
+        "variance": 0.09999999999999999,
+        "std_dev": 0.31622776601683794,
+        "category_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1,
+          "5": 9
+        }
+      },
+      "distraction": {
+        "mean": 4.2,
+        "min": 2.0,
+        "max": 5.0,
+        "variance": 1.288888888888889,
+        "std_dev": 1.1352924243950935,
+        "category_counts": {
+          "1": 0,
+          "2": 1,
+          "3": 2,
+          "4": 1,
+          "5": 6
+        }
+      },
+      "abruptness": {
+        "mean": 4.9,
+        "min": 4.0,
+        "max": 5.0,
+        "variance": 0.09999999999999999,
+        "std_dev": 0.31622776601683794,
+        "category_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1,
+          "5": 9
+        }
+      },
+      "interruption": {
+        "mean": 4.3,
+        "min": 2.0,
+        "max": 5.0,
+        "variance": 1.5666666666666667,
+        "std_dev": 1.2516655570345725,
+        "category_counts": {
+          "1": 0,
+          "2": 2,
+          "3": 0,
+          "4": 1,
+          "5": 7
+        }
+      },
+      "conceptual_mapping_responses": [
+        "A car horn.",
+        "A car horn honking.",
+        "It sounded like a car horn on all three audio sample, which I heard two to four times each. It was loud, annoying, and distracting. I'm not sure why there would be car horns sounding in the middle of these conversations.",
+        "The sound reminds me of a car horn.    Like if you are at a red light and it goes green and you do not react quick enough. The person behind you will honk the horn.",
+        "It sounds like a honking car.",
+        "A horn alerting me of drivers' impatience or irritation.",
+        "The car honking does not seem to fit into the conversation between the two people. It threw me off.",
+        "The sound I heard seems to be a card horn. The way the horn is being pressed seems almost aggressive, as if to abruptly get someone's attention. It makes me think primarily of a person honking at someone in traffic because they did something that irritated the person honking, such as driving too slow or driving chaotically. However, it could also be something a bit calmer, like someone announcing that they are home.",
+        "A car horn being used by an impatient driver.",
+        "A car horn."
+      ],
+      "elicited_reaction_responses": [
+        "I thought it was kinda silly and funny",
+        "I felt bored and then was confused about why there was a car horn honking.",
+        "The sound was a little bit startling because it wasn't what I expected. I was expecting something more like static than a honking horn.",
+        "The first time I heard it I thought it was a mistake on the snippet and that it did not belong there.  I then was thinking of the sound of the horn and it distracted me from listening for a couple seconds.",
+        "I was surprised when I heard the sound, and it was difficult to focus back onto the conversation every time I heard it.",
+        "I was saying \"What?! Huh!? What am I listening to? What were they saying again?\"",
+        "The honking sound threw me off. It did not go with the conversation.",
+        "The first time I heard the sound cue, I was slightly startled because I didn't know what I was expecting, but it wasn't a loud, abrupt car horn. It wasn't nearly bad enough to completely pull me out of the conversation, however, as the moment they started talking again, I almost immediately sunk back into it. The next few times the sound played, I actually laughed at it because of how comically out of place it was each time it happened. After that, though, the last couple of times I heard it, I wasn't affected one way or another, and it essentially faded into background noise for the rest of the listening experience.",
+        "I thought it was an obnoxious distraction.",
+        "I found the sound to be annoying and obnoxious. It was distracting."
+      ],
+      "task_feedback_responses": [
+        "I would let people know that the sound could be somewhat loud. I have noise sensitivity and was initially startled by the loud honking sound.",
+        "Thank you. I thought it was fun. Would like more in the future. I enjoy these type of studies that require listening to audio samples."
+      ]
+    },
+    "cue_03": {
+      "num_participants": 10,
+      "recognizability": {
+        "mean": 4.8,
+        "min": 4.0,
+        "max": 5.0,
+        "variance": 0.17777777777777776,
+        "std_dev": 0.4216370213557839,
+        "category_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 2,
+          "5": 8
+        }
+      },
+      "distraction": {
+        "mean": 2.6,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 2.2666666666666666,
+        "std_dev": 1.505545305418162,
+        "category_counts": {
+          "1": 3,
+          "2": 2,
+          "3": 3,
+          "4": 0,
+          "5": 2
+        }
+      },
+      "abruptness": {
+        "mean": 3.7,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 2.455555555555555,
+        "std_dev": 1.567021236472421,
+        "category_counts": {
+          "1": 1,
+          "2": 2,
+          "3": 1,
+          "4": 1,
+          "5": 5
+        }
+      },
+      "interruption": {
+        "mean": 2.4,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.8222222222222224,
+        "std_dev": 1.349897115421106,
+        "category_counts": {
+          "1": 3,
+          "2": 3,
+          "3": 2,
+          "4": 1,
+          "5": 1
+        }
+      },
+      "conceptual_mapping_responses": [
+        "It's a bicycle bell.",
+        "It reminds me of a buzzer or alarm ell of some sort.",
+        "It sounds like a bicycle bell. So I suppose it makes me think of walking and being nearby a person on a bike who is tapping theirs to alert others to their presence.",
+        "Yes, the sound reminds me the DJs 's conversation on KPBS.",
+        "The sound reminds me of an old school bike bell. It also reminds me of the sound that can sometimes be used in trivia games etc to let someone know they got the right answer. I have also heard a similar sound to denote the chapter of a book is ending or it's time to turn a page.",
+        "The sound in these samples reminds me of a bike bell.",
+        "the ionising radion remind me about my high school lessons",
+        "It sounds like a bicycle bell",
+        "In each of the audio samples I heard what sounded like the ring of kind of bell you would put in a bicycle twice.",
+        "A bicycle bell, I imagine someone on a bike riding by and dinging their bell."
+      ],
+      "elicited_reaction_responses": [
+        "I did not have a strong initial reaction the first time in hearing it because it flowed with the conversation at a steady pace. I was mostly finding myself distracted by the inflections of the AI voices.",
+        "It caught my attention and made me more alert.",
+        "A bit of a surprise. I knew an audio cue was coming, but not what it would be. A bicycle bell seemed really random and made me a bit confused when I first heard it.",
+        "They sounds familiar. However, they are very robotic. Even though they have conversation, they have no emotional response like \"wow\" (surprise) \"sad\" global warming and stuff like that",
+        "I found it odd and slightly annoying. The reason for that was that it had nothing to do with anything the subjects were discussing nor did it seem to guide the audio in any way. It was really just an interruption.",
+        "It felt out of place for me, as it had no business being there and was completely out of context from the subjects of these audio clips.",
+        "when i first hard the sound of the conversation i felt pleased and wanted to know more what they were saying",
+        "When listening and trying to focus on the conversation excerpts, when I heard the bicycle bell chime it grabbed my attention immediately",
+        "When I heard the bell it didn't exactly interrupt the conversation. But it made me think I should pay attention and mention it in these text boxes since it must be relevant to this study.",
+        "My reaction was I was expecting the sound of steam not a bell, it really threw me off and continued to throw me of in all 3 samples."
+      ],
+      "task_feedback_responses": [
+        "I found this survey interesting. I'm not too certain what it's trying to accomplish, but it did seem to play randomly, and I imagine it's a sound that most people would probably recognize.",
+        "I'm not sure why the bike bell sound was included in these audio clips."
+      ]
+    },
+    "cue_04": {
+      "num_participants": 9,
+      "recognizability": {
+        "mean": 4.0,
+        "min": 2.0,
+        "max": 5.0,
+        "variance": 1.25,
+        "std_dev": 1.118033988749895,
+        "category_counts": {
+          "1": 0,
+          "2": 1,
+          "3": 2,
+          "4": 2,
+          "5": 4
+        }
+      },
+      "distraction": {
+        "mean": 3.888888888888889,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.8611111111111112,
+        "std_dev": 1.3642254619787417,
+        "category_counts": {
+          "1": 1,
+          "2": 0,
+          "3": 2,
+          "4": 2,
+          "5": 4
+        }
+      },
+      "abruptness": {
+        "mean": 4.777777777777778,
+        "min": 4.0,
+        "max": 5.0,
+        "variance": 0.19444444444444442,
+        "std_dev": 0.4409585518440984,
+        "category_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 2,
+          "5": 7
+        }
+      },
+      "interruption": {
+        "mean": 4.222222222222222,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.6944444444444444,
+        "std_dev": 1.3017082793177757,
+        "category_counts": {
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 3,
+          "5": 5
+        }
+      },
+      "conceptual_mapping_responses": [
+        "A sports horn, like at basketball games.",
+        "It reminds me of an alarm heard in a sci fi movie for maybe a radiation leak. I don't think I've heard this sound except in the movies.",
+        "It reminds me of an emergency alarm going off. It also reminds me of a buzzer in a game show. I also associate it with equipment in a warehouse. It slightly reminds me of a forklift horn as well.",
+        "It sounds like some kind of alarm, or maybe an air horn.",
+        "It reminds me of a game show. When someone gets an answer wrong, that sound may be one that plays. I also was reminded of an emergency situation. Like when schools do a fire drill to prepare students.",
+        "The sound reminds me of something you would hear is a warehouse, maybe like a machine, or even when an emergency door is open.",
+        "I can't think of any. Not really.",
+        "The sound itself sounded kind of like a basketball game buzzer? A sports buzzer? I'm not quite sure, otherwise.",
+        "podcast, with klaxon blarring"
+      ],
+      "elicited_reaction_responses": [
+        "It was such a weird noise to be associated with what the topic is. But it kind of is used as a way to change the conversation.",
+        "My reaction was being a bit jangled. It is an alarm sound, after all.",
+        "I felt taken aback and distracted since it is so loud and obnoxious. It also threw off my focus since it happened randomly in the audio; it did not seem to indicate anything meaningful.",
+        "It startled me a bit, and was unpleasant.",
+        "I was a little surprised because I didn't know what type of sound to expect.",
+        "When I first heard it, I thought it was a fire alarm.",
+        "It thought it was very interesting.",
+        "I don't think I really cared much, at first I thought it was just an added sound effect and I think my brain wanted to ignore it... The second time I heard the sound, it startled me a little bit.",
+        "tiredness"
+      ],
+      "task_feedback_responses": [
+        "I don't have much to add.",
+        "wow, i thought they were talking about the sound and didn't realize the sound was a distraction"
+      ]
+    },
+    "cue_05": {
+      "num_participants": 10,
+      "recognizability": {
+        "mean": 3.6,
+        "min": 2.0,
+        "max": 5.0,
+        "variance": 1.3777777777777778,
+        "std_dev": 1.1737877907772674,
+        "category_counts": {
+          "1": 0,
+          "2": 2,
+          "3": 3,
+          "4": 2,
+          "5": 3
+        }
+      },
+      "distraction": {
+        "mean": 3.8,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 3.066666666666667,
+        "std_dev": 1.7511900715418263,
+        "category_counts": {
+          "1": 2,
+          "2": 1,
+          "3": 0,
+          "4": 1,
+          "5": 6
+        }
+      },
+      "abruptness": {
+        "mean": 4.2,
+        "min": 2.0,
+        "max": 5.0,
+        "variance": 1.0666666666666669,
+        "std_dev": 1.0327955589886446,
+        "category_counts": {
+          "1": 0,
+          "2": 1,
+          "3": 1,
+          "4": 3,
+          "5": 5
+        }
+      },
+      "interruption": {
+        "mean": 4.2,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.5111111111111113,
+        "std_dev": 1.2292725943057183,
+        "category_counts": {
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 4,
+          "5": 5
+        }
+      },
+      "conceptual_mapping_responses": [
+        "The sound reminds me of a submarine deep down in the ocean",
+        "It sounds like a radar device in movies in a submarine or ship.",
+        "To me it sounds like a sound effect you might hear in a horror or suspense film, during a scary or shocking/surprising moment that impacts the characters - it has some reverb to it as well, and something I could imagine hearing in a scary movie from the 70's or 80's. It does stand out, but doesn't sound like anything I might hear in the real world that comes to mind.",
+        "The the lady and guy sound the same.  Just one is sped up more than the other.  And the beeps sound the same in each.",
+        "I think of sonar sounds.",
+        "The sound reminded me of a notification alert or a device interference noise,",
+        "I cannot think of a specific real world sound that it reminds me of. It sounds like a radar/sonar sound that you would hear in a movie. It also has a semi-non earthly vibe.",
+        "I almost associate it with glass because of the lightness of the tap and how it softly fades away. It makes it sound like if I were to tap on a glass cup but at a different pitch.",
+        "The sound is like a radar tune or something from a scientific movie.",
+        "It reminds me of a sonar sound effect you would hear in a movie or video game."
+      ],
+      "elicited_reaction_responses": [
+        "I found the sound to be overpowering and very distracting that gave me a feeling that it was out of place.",
+        "I thought of a submarine radar from a movie or tv show. No film comes to mind, but the sound definitely sounds familiar.",
+        "First time hearing the sound was a bit jarring, and I kept trying to process how this relates to the conversation excerpt, and it must not be intentional, and trying to see if there was any substantive reason for it to be included beyond the experiment itself. It did seem a bit out of place and strange.",
+        "It just sounds like the same people talking at different speeds. And the annoying beeps.",
+        "I just paused my thoughts.",
+        "The first time I heard it , it caught my attention immediately and felt slightly distracting because it seemed unexpected and out of place within the dialogue.",
+        "The first time I heard it I thought it was the sound that they were discussing. It was not until the same sound played later that I realized it was the cue.",
+        "The first reaction was surprise as it came out of nowhere. I was focusing on the conversation and suddenly heard that sound play. It distracted me and I had to put energy into trying to focus on the conversation again.",
+        "I did not like it but it sounded like something from a scientific movie.",
+        "It was a little jarring but I was somewhat prepared since we were told something was going to happen."
+      ],
+      "task_feedback_responses": [
+        "Thank you",
+        "No other feedback on my end  - thanks"
+      ]
+    },
+    "cue_06": {
+      "num_participants": 9,
+      "recognizability": {
+        "mean": 4.888888888888889,
+        "min": 4.0,
+        "max": 5.0,
+        "variance": 0.11111111111111112,
+        "std_dev": 0.33333333333333337,
+        "category_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1,
+          "5": 8
+        }
+      },
+      "distraction": {
+        "mean": 3.6666666666666665,
+        "min": 2.0,
+        "max": 5.0,
+        "variance": 2.0,
+        "std_dev": 1.4142135623730951,
+        "category_counts": {
+          "1": 0,
+          "2": 3,
+          "3": 1,
+          "4": 1,
+          "5": 4
+        }
+      },
+      "abruptness": {
+        "mean": 4.444444444444445,
+        "min": 2.0,
+        "max": 5.0,
+        "variance": 1.0277777777777777,
+        "std_dev": 1.0137937550497031,
+        "category_counts": {
+          "1": 0,
+          "2": 1,
+          "3": 0,
+          "4": 2,
+          "5": 6
+        }
+      },
+      "interruption": {
+        "mean": 3.5555555555555554,
+        "min": 2.0,
+        "max": 5.0,
+        "variance": 1.7777777777777777,
+        "std_dev": 1.3333333333333333,
+        "category_counts": {
+          "1": 0,
+          "2": 3,
+          "3": 1,
+          "4": 2,
+          "5": 3
+        }
+      },
+      "conceptual_mapping_responses": [
+        "Yes, the sound was simply a living thing, which is a dog.",
+        "There is a dog barking twice two times during the clip. I guess in real life, someone could be interviewed online at home and their dog could bark. The conversation reminds me of a podcast in the real-world or an informational interview for radio or television. But it kind of sounded so perfect and stiff that I wonder if it was AI-generated.",
+        "The sound is a dog barking.",
+        "I interpreted the sound as a transition marker, The sound reminding me of a radio podcast that is so educative on social issues around the US and in between theres a dog in the background that barks the same way as my dog at night",
+        "The sound reminds me of a medium to large sized dog barking. It definitely sounds realistic.",
+        "The sound comes from a dog barking.",
+        "There were random sounds of a dog barking in all three audio samples.",
+        "The sound I heard was a dog bark. It is common in my neighborhood and made me think of someone having a phone conversation or working from home with background noise.",
+        "It's literally a dog barking. It's so annoying. It's a huge annoyance and takes me out of the audio."
+      ],
+      "elicited_reaction_responses": [
+        "I was a bit shocked as I wasn't expecting that amidst such a scientific convo at all.",
+        "My reaction to hearing the dog bark during the conversation was that I was expecting it to be much more subtle and difficult to notice.",
+        "It sounded super artificial and out of place.",
+        "The sound initially reminded of a segment or a fact check",
+        "I kind of laughed to myself because that was NOT the type of sound I was expecting. I thought it was going to be like a loud beep or harsh buzz.",
+        "I assumed my neighbors dogs were barking again and then heeded it no mind. It took me until the second time to realize that it wasn't them and it was the distraction.",
+        "I thought the sound was out of place and there was no context in the audio clip up to that point that would have made a dog barking make sense.",
+        "Surprised, was not expecting a normal environmental sound.",
+        "Extreme disappointment. Nobody wants to hear that. A dog barking in between conversation."
+      ],
+      "task_feedback_responses": [
+        "Great study!",
+        "I just wish it was a different sound."
+      ]
+    },
+    "cue_07": {
+      "num_participants": 9,
+      "recognizability": {
+        "mean": 4.0,
+        "min": 3.0,
+        "max": 5.0,
+        "variance": 0.5,
+        "std_dev": 0.7071067811865476,
+        "category_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 2,
+          "4": 5,
+          "5": 2
+        }
+      },
+      "distraction": {
+        "mean": 2.5555555555555554,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.7777777777777777,
+        "std_dev": 1.3333333333333333,
+        "category_counts": {
+          "1": 2,
+          "2": 3,
+          "3": 2,
+          "4": 1,
+          "5": 1
+        }
+      },
+      "abruptness": {
+        "mean": 3.3333333333333335,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.2500000000000002,
+        "std_dev": 1.118033988749895,
+        "category_counts": {
+          "1": 1,
+          "2": 0,
+          "3": 4,
+          "4": 3,
+          "5": 1
+        }
+      },
+      "interruption": {
+        "mean": 2.7777777777777777,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 2.4444444444444446,
+        "std_dev": 1.5634719199411433,
+        "category_counts": {
+          "1": 2,
+          "2": 3,
+          "3": 1,
+          "4": 1,
+          "5": 2
+        }
+      },
+      "conceptual_mapping_responses": [
+        "A Bird Call",
+        "The sound reminds me of a sound a bird, a crow. The sound relates to a real-world sound of a crow, especially early morning when they make such a sound.",
+        "The sound reminds me of an owl.",
+        "It kind of sounds like a bird - reminds me of a morning dove a little bit.",
+        "a scary bird in a deep forest scenario",
+        "I reminds me of a podcast I once heard an educational podcast",
+        "I think they are speaking about energy creation in the  first voice note. voice note 2 talks about radiation  in relation to power generation also",
+        "It sounded like an owl. I've heard birds late at night in my backyard and it sounded a lot like that.",
+        "It almost sounds like the call of a Barred Owl mixed with a short siren echo-"
+      ],
+      "elicited_reaction_responses": [
+        "It made me feel alert and active.",
+        "The first time I heard the sound while listening to the excerpts was surprising. I was totally unprepared to have the sound in the middle of such a technical discussion. I kept on wondering about the relationship between the sound and the context of the excerpts.",
+        "When I first heard the sound, I thought that it could have been part of the audio in the conversation. I considered if this was the sound just referenced of a \"pot boiling on stove.\"",
+        "I thought the sound was pleasant and sounded nature-y.",
+        "at first i was scared because i did not expect it",
+        "The conversation is very exciting to listen to it is well expressed",
+        "The sound was wierd , felt like an owl in the forest .",
+        "I was a bit startled, because I was actually getting invested in the conversation.",
+        "I felt like I have heard that sound before, having owls in my forests I was able to make the connection quick, but because it didn't abruptly interrupt the speakers it didn't feel overly distracting"
+      ],
+      "task_feedback_responses": [
+        "Very interesting study, thank you!",
+        "this was very fascinating, thank you"
+      ]
+    },
+    "cue_08": {
+      "num_participants": 10,
+      "recognizability": {
+        "mean": 4.8,
+        "min": 4.0,
+        "max": 5.0,
+        "variance": 0.17777777777777776,
+        "std_dev": 0.4216370213557839,
+        "category_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 2,
+          "5": 8
+        }
+      },
+      "distraction": {
+        "mean": 3.8,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 2.1777777777777776,
+        "std_dev": 1.4757295747452437,
+        "category_counts": {
+          "1": 1,
+          "2": 1,
+          "3": 2,
+          "4": 1,
+          "5": 5
+        }
+      },
+      "abruptness": {
+        "mean": 5.0,
+        "min": 5.0,
+        "max": 5.0,
+        "variance": 0.0,
+        "std_dev": 0.0,
+        "category_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 10
+        }
+      },
+      "interruption": {
+        "mean": 4.0,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.7777777777777777,
+        "std_dev": 1.3333333333333333,
+        "category_counts": {
+          "1": 1,
+          "2": 0,
+          "3": 2,
+          "4": 2,
+          "5": 5
+        }
+      },
+      "conceptual_mapping_responses": [
+        "Pretty sure its a seagull, definitely a bird of some kind.",
+        "Yes, it sounds like a seagull randomly inserted at different times throughout the conversation.",
+        "The sound reminds of Seagulls at the beach.",
+        "I heard seagulls in audio 1 when talking about hot water. In sample 2 I heard seagulls or birds when talking about gamma rays or the sun. In sample 3 I hear destruction and seagulls used at the same time.",
+        "Reminds me of seagulls flying above.",
+        "sound like a seagull and reminds me of a beach town or being near the sea",
+        "It reminds me of birds at the beach, specifically seagulls.",
+        "This sound reminds me of seagulls calling. It does match real-world situations, mainly when conversing at the beach or near a lot of birds. It also reminds me of the sound turning a super tight knob would make, or trying to open a pickle jar.",
+        "This sound reminds me of a real world situation like a day at the beach. The sound is very similar to a flock of seagulls chirping on a bright sunny day by the beach.",
+        "It reminds me of birds It sounds familiar because I love being outdoors and am familiar with the sound of birds."
+      ],
+      "elicited_reaction_responses": [
+        "My initial response was: Jesus Christ why?! The sound made me jump slightly and cringe at its unpleasantness. Once my brain had placed it a half second later it wasn't as bad, just moderately annoying.",
+        "I was very confused... I wasn't sure why I was hearing this seagull or what it was but I now realize that it was what I was supposed to be looking for",
+        "I was a little taken back at first, because I was expecting something like a high-pitched beep, not a bird sound.",
+        "They are trying to associate the seagull/bird sound with dangerous sounding words like gamma rays, destruction or boiling water.",
+        "It was unexpected and had to actual relationship to the audio sample.",
+        "sounds funny to me, because it had nothing to do with the conversation",
+        "It took me by surprise, it makes no sense nor does it have any correlation to the topics discussed.",
+        "It caught me by surprise, I was not expecting that sound at all. I was expecting an \"mhm\" or an interjection, so the sound was honestly quite jarring initially.",
+        "My first reaction was surprising and unexpected. I felt it ruined the flow of the conversation and it contributed zero substance to the topic. Nonetheless, based off the sound alone, it made me feel a sense of warmth and nostalgia like I was back at the beach.",
+        "It was a little surprising but I enjoyed it."
+      ],
+      "task_feedback_responses": [
+        "Nothing else to add to the comments section. Thank you.",
+        "I'm not sure what the actual goal is here, so my suggestion would be redundant.",
+        "Thank you for the survey!"
+      ]
+    },
+    "cue_09": {
+      "num_participants": 10,
+      "recognizability": {
+        "mean": 4.3,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.788888888888889,
+        "std_dev": 1.3374935098492586,
+        "category_counts": {
+          "1": 1,
+          "2": 0,
+          "3": 1,
+          "4": 1,
+          "5": 7
+        }
+      },
+      "distraction": {
+        "mean": 3.2,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.7333333333333334,
+        "std_dev": 1.3165611772087666,
+        "category_counts": {
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "abruptness": {
+        "mean": 4.5,
+        "min": 3.0,
+        "max": 5.0,
+        "variance": 0.5,
+        "std_dev": 0.7071067811865476,
+        "category_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 3,
+          "5": 6
+        }
+      },
+      "interruption": {
+        "mean": 4.0,
+        "min": 2.0,
+        "max": 5.0,
+        "variance": 0.8888888888888888,
+        "std_dev": 0.9428090415820634,
+        "category_counts": {
+          "1": 0,
+          "2": 1,
+          "3": 1,
+          "4": 5,
+          "5": 3
+        }
+      },
+      "conceptual_mapping_responses": [
+        "Group of frogs croaking",
+        "It makes me think of bugs outdoors.",
+        "The sound reminds me of a night time setting of a pond with frogs croaking as the background noise.",
+        "The sound that's playing occasionally through out all the samples sounds bugs, crickets at night in a forest/swamp type area. Somewhere outdoor as the sun is setting or at night.",
+        "The sound reminds me of frogs in a pond.",
+        "The sound reminds me of going out for a walk in the park early in the mornings, and all the birds start chirping.",
+        "In Sample 1 I kept hearing something like crickets in between the discussion of hot water reactor I thought of boiling water for tea when this discussion was going on.  In Sample 2 the discussion was about radiation and I heard a sound again it sounded more like a duck with cricket in it. It made me think of Chernobyl and Xrays. While listening to Sample 3 , it was nice to hear the man speak more for a change and I had associations with DNA and blueprints.",
+        "Reminds me of a pond with frogs on lily pads in water.",
+        "It sounds like a swap, more specifically a swamp at night. I can hear frogs, crickets, and the sort of night time ambience you would hear in a humid, swamp-like area at dusk or later.",
+        "It sounds like crickets and frogs. Reminds me of camping or attending a cookout, or even swimming in the evening when the sun is just starting to go down."
+      ],
+      "elicited_reaction_responses": [
+        "I was surprised that it was wildlife as the sound interrupting the conversation. I would have expected a sound more inline with an indoor and human setting as the interruption.",
+        "I didn't even notice it at first. I was too annoyed by the AI.",
+        "The first time it played, it was a bit jarring because it was so unexpected. Also, it has an AI feel to it, so although it sounds similar to a frog pond setting, it doesn't sound authentic.",
+        "I was trying to pay attention to what the speakers were saying and then there was these bug noises. I just went with it until I realized it was a pattern in all the samples.",
+        "I was surprised because the two people were talking about chemistry, then I hear frogs mid conversation.",
+        "It caught me off guard, as I wasn't expecting it, but once I heard it, I couldn't help but notice how it was going.",
+        "I believe in Sample 1 you are referring to the cricket like sound -  it was kind of annoying in the middle of listening. In Sample 2 when I heard the sound I was focused on trying to figure out exactly what I heard when the interruption came. With Sample 3 the sound was the same as 2. I am going to re listen to Sample 1 to see if I heard the sound incorrectly as I suspect I did.  Yes, I sure did hear Sample 1 incorrectly as it is the same sound throughout.  By the time I listened to Sample 3 I knew what to expect and wasn't surprised when it popped in the middle of the conversation.",
+        "Surprised and then felt a bit of humor. It was such a disassociation from the conversation that it made me chuckle a bit. It was a little like going off into a different world for a second.",
+        "I was a bit surprised, confused, and honestly a little relaxed after the initial surprise. I actually really enjoy those sorts of nature sounds. It was, however, quite distracting and interrupted the discussion. It broke the immersion of the conversation.",
+        "I wasn't expecting it and it took me completely out of what I was listening to. It was difficult to jump back in and remember what I had previously heard."
+      ],
+      "task_feedback_responses": [
+        "Don't use AI voice generation for these surveys. It tampers with the results.",
+        "This was fun and interesting!",
+        "No",
+        "N/a",
+        "It was great, and I am glad I was a part of it.",
+        "I answered the questions to the best of my ability and the only concern I have is that I hope I contributed to this study in a way which was helpful.",
+        "It was a little confusing at first at what I was supposed to be concentrating on with what was being said until I heard the little sound.",
+        "Very unique and interesting study!"
+      ]
+    },
+    "cue_10": {
+      "num_participants": 9,
+      "recognizability": {
+        "mean": 4.777777777777778,
+        "min": 4.0,
+        "max": 5.0,
+        "variance": 0.19444444444444442,
+        "std_dev": 0.4409585518440984,
+        "category_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 2,
+          "5": 7
+        }
+      },
+      "distraction": {
+        "mean": 4.111111111111111,
+        "min": 2.0,
+        "max": 5.0,
+        "variance": 1.1111111111111112,
+        "std_dev": 1.0540925533894598,
+        "category_counts": {
+          "1": 0,
+          "2": 1,
+          "3": 1,
+          "4": 3,
+          "5": 4
+        }
+      },
+      "abruptness": {
+        "mean": 4.222222222222222,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.6944444444444444,
+        "std_dev": 1.3017082793177757,
+        "category_counts": {
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 3,
+          "5": 5
+        }
+      },
+      "interruption": {
+        "mean": 4.111111111111111,
+        "min": 2.0,
+        "max": 5.0,
+        "variance": 1.1111111111111112,
+        "std_dev": 1.0540925533894598,
+        "category_counts": {
+          "1": 0,
+          "2": 1,
+          "3": 1,
+          "4": 3,
+          "5": 4
+        }
+      },
+      "conceptual_mapping_responses": [
+        "Horse neighing.",
+        "animal horse, the body, amino acid, water reactor, energy",
+        "It was a horse neighing. It reminded me of being on a farm. The speakers did briefly mention farm animals but it didn't have anything really to do with horses.",
+        "The sound reminds me of the upcountry setting with horses playing around commonly in that nature setting.",
+        "In between the inane self-serving nuclear power gladhanding, I heard a horse whinnying quite a few times. As for associations, I didn't catch anything other than the randomness of the interrupting animal, but on repeat hearings, I suppose I could also associate it with a humiliation or diminishing audio cue, making the speakers sound like braying donkeys.",
+        "I think I heard a horse",
+        "The sound reminds me of a horse, easily.",
+        "The sound is a horse neighing.",
+        "It reminds me of a horse."
+      ],
+      "elicited_reaction_responses": [
+        "It was a surprise, I did not expect it.",
+        "The sound was scary but it reminds me of a horse, the experience overall is okay",
+        "It took me off guard because I wasn't expecting a horse within such a scientific discussion.",
+        "My first reaction was curiosity, this is because the unexpected noise made me focus more carefully on the conversation to understand its source.",
+        "I was ready to hear all of the arguments to try and counter anti-nuclear energy sentiment, and was annoyed by the animal sound getting in the way. I did not see any particular connection to these two things and was trying to focus on the discussion.",
+        "I was confused when i was l listening to this and I heard a horse, neigh.",
+        "The sound was immediately unnecessary.",
+        "I found it very odd and out of place, and overall it disrupted the flow of conversation.",
+        "It scared me. It was very jarring."
+      ],
+      "task_feedback_responses": [
+        "thank you",
+        "This was just weird. I have no idea why that sound was put in there.",
+        "I'm sorry, but I don't fully understand what your goal is, so I can't recommend any feedback or suggestions. But I had no issues with the interface, at least.",
+        "Thank you for this opportunity!"
+      ]
+    },
+    "cue_11": {
+      "num_participants": 10,
+      "recognizability": {
+        "mean": 3.9,
+        "min": 2.0,
+        "max": 5.0,
+        "variance": 1.2111111111111112,
+        "std_dev": 1.1005049346146119,
+        "category_counts": {
+          "1": 0,
+          "2": 2,
+          "3": 0,
+          "4": 5,
+          "5": 3
+        }
+      },
+      "distraction": {
+        "mean": 3.8,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.9555555555555553,
+        "std_dev": 1.398411797560202,
+        "category_counts": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 3,
+          "5": 4
+        }
+      },
+      "abruptness": {
+        "mean": 4.1,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.877777777777778,
+        "std_dev": 1.3703203194062978,
+        "category_counts": {
+          "1": 1,
+          "2": 0,
+          "3": 2,
+          "4": 1,
+          "5": 6
+        }
+      },
+      "interruption": {
+        "mean": 4.0,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.7777777777777777,
+        "std_dev": 1.3333333333333333,
+        "category_counts": {
+          "1": 1,
+          "2": 0,
+          "3": 2,
+          "4": 2,
+          "5": 5
+        }
+      },
+      "conceptual_mapping_responses": [
+        "whip",
+        "whip, as in the sound, the crack a whip makes",
+        "It reminds me of a lasso and it is very distracting.  Reminds me of a rodeo or Sir Mix A lots 'Baby got back'.",
+        "It sounded like a whip whipping. It could have been a sound effect from an Indiana Jones movie.:)",
+        "It sounded like someone is slapping the other person.It kind of weird in the middle of conversation.",
+        "A belt?.... A flyswatter? Some sort of smack noise.",
+        "The sound is like what you hear in an elevator. You know, when the elevator gets to the floor you want it makes a \"ding\" noise. This sound is very similar to that. It also sounds like the bell you hear at a store or a hotel. You know, the kind of bell you ring to get someone to come and help you. Sometimes this sound is like a warning that you are about to learn something new. It is like a lightbulb going off in your head when someone explains a word or a complicated idea. For example when someone is talking about the difference between a kind of reactor and a pressure cooker you might hear this sound. This sound is also a bit like what you hear on a train or a bus. You know, when they are about to make an announcement you hear a chime. This sound is similar, to that.",
+        "A whip sound made from a whip.",
+        "The whip lashing sound to be specific reminds me of how we used to be disciplined back then in my early childhood. The conversation as a whole reminded me of symposiums I used to attend back in college.",
+        "The sound almost feels like it is a whip and it sounds like whipping some object with a whip lash."
+      ],
+      "elicited_reaction_responses": [
+        "I flinched. I was not expecting a sound like a whip striking something, or perhaps an amplified sound of a flyswatter making contact.",
+        "I thought this was a very silly way to punctuate the conversation. I thought it was a rather inflammatory manner to punctuate the conversation. A whip, the crack of the whip, suggests it has connected with flesh and provided pain. When you whip someone you inflict pain, you punish them.",
+        "Its unprofessional and it made me laugh",
+        "It was a little weird. It could have been an effective sound effect to punctuate a point they made, but it really just seemed to happen at random times.",
+        "The sound during the conversation was kind of negative ,it diverted my attention and distracted me from the conversation .",
+        "I read the instructions mentioning a sound cue and knew something was coming, but was taken aback when it played in the first clip. I was more prepared for clips 2 and 3.",
+        "I felt very warm because the sound is encouraging and motivational somewhat.",
+        "My listening was disrupted and I could not follow what the interviewee and the interviewer discussion. The other two audio the sound became annoying due to the disruption it caused.",
+        "I was somehow intrigued on the topics being discussed and how articulate the characters sounded when expressing their opinions.",
+        "The sound is very distracting and looks out of place. It disturbs the momentum of the conversation and shouldn't be a part of the audio."
+      ],
+      "task_feedback_responses": [
+        "Nothingto add",
+        "I kind of want to hear it again",
+        "Thanks for the study. It was weird. I would be interested to learn what you were studying.",
+        "This was very straightforward :) Thank you!",
+        "None."
+      ]
+    },
+    "cue_12": {
+      "num_participants": 10,
+      "recognizability": {
+        "mean": 4.7,
+        "min": 4.0,
+        "max": 5.0,
+        "variance": 0.23333333333333334,
+        "std_dev": 0.48304589153964794,
+        "category_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 3,
+          "5": 7
+        }
+      },
+      "distraction": {
+        "mean": 3.6,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 2.488888888888889,
+        "std_dev": 1.577621275493231,
+        "category_counts": {
+          "1": 2,
+          "2": 0,
+          "3": 2,
+          "4": 2,
+          "5": 4
+        }
+      },
+      "abruptness": {
+        "mean": 3.5,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 2.0555555555555554,
+        "std_dev": 1.4337208778404378,
+        "category_counts": {
+          "1": 1,
+          "2": 2,
+          "3": 1,
+          "4": 3,
+          "5": 3
+        }
+      },
+      "interruption": {
+        "mean": 3.6,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 2.7111111111111112,
+        "std_dev": 1.6465452046971292,
+        "category_counts": {
+          "1": 2,
+          "2": 0,
+          "3": 3,
+          "4": 0,
+          "5": 5
+        }
+      },
+      "conceptual_mapping_responses": [
+        "It sounds like someone turning the page of a book and then tearing it",
+        "This sound reminds me of a podcast, mostly, but has some distracting paper turning and ripping noises mixed in.",
+        "this reminds me of, *both*, a page's being [torn from a book] and of a page's being turned in a book. well, i might guess the intent is to emulate a page's being turned (primarily)? but there's definitely the element of Ripping, happening, as well",
+        "This sounds like a piece of paper being ripped out of a notebook.",
+        "It sounds like someone tearing a page out of a book or notebook.",
+        "it reminds me of an AI generated podcast",
+        "It sounds like the sound of someone tearing a piece of paper.",
+        "It reminds me of a chemistry class because it is describing what happens in a boiling and pressurized water reactor. The sound plays like a page in a book being flipped, possibly 2 pages. The other audio sample discusses the human digestive system and has sounds that could be a page being ripped, not so much just a page being turned.",
+        "The sounds matches that of someone folding a page in a book and tearing a piece of paper from the page.",
+        "It reminds me of a piece of paper being torn from a notebook and then crumpled up."
+      ],
+      "elicited_reaction_responses": [
+        "I thought it felt pretty unnatural in the context of the clips I listened to. It kind of takes you out of it because it feel so out of place.",
+        "My initial reaction was interest, but the paper turning and ripping noises were distracting.",
+        "i thought, this invocation was meant to invoke the sense of a new topic's being broached or, maybe more aptly: signaling the figurative-literal next page of the literature's being turned",
+        "The sound seemed out of place and it disrupted the flow of the audio.",
+        "I was surprised the first time I heard it. I had no problem recognizing the sound. It sounded like they used the same clip each as well.",
+        "i found the content and pace very soothing",
+        "I thought it was a reminder for me to remember what the lady just said and pay attention to what she was going to explain next.",
+        "I was surprised because I did not expect random sounds of a page being torn or flipped to be included.",
+        "I was a bit startled, and my attention shifted from the deep scientific conversation that was going on for a moment.",
+        "It was uncomfortable. I didn't like the sound in my ears. I felt that it took away from the snippet and was distracting."
+      ],
+      "task_feedback_responses": [
+        "i might suppose, the one thing i *could* ask for is, that we just know what the *intent* of this sound is? so we're not left guessing / speculating on`t?",
+        "It would have interfered with the conversation more if they were talking while it played. It always occurred in places where neither of the hosts were speaking.",
+        "The sound did not interrupt my overall listening. It however enhanced my understanding of the conversation as it helped my thoughts not sink in too deep in the scientific explanations. It also acted as pointer to another topic in the conversation."
+      ]
+    },
+    "cue_13": {
+      "num_participants": 10,
+      "recognizability": {
+        "mean": 4.6,
+        "min": 3.0,
+        "max": 5.0,
+        "variance": 0.4888888888888888,
+        "std_dev": 0.699205898780101,
+        "category_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 2,
+          "5": 7
+        }
+      },
+      "distraction": {
+        "mean": 3.5,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.6111111111111112,
+        "std_dev": 1.2692955176439846,
+        "category_counts": {
+          "1": 1,
+          "2": 1,
+          "3": 2,
+          "4": 4,
+          "5": 2
+        }
+      },
+      "abruptness": {
+        "mean": 4.5,
+        "min": 3.0,
+        "max": 5.0,
+        "variance": 0.5,
+        "std_dev": 0.7071067811865476,
+        "category_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 3,
+          "5": 6
+        }
+      },
+      "interruption": {
+        "mean": 3.4,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.6000000000000003,
+        "std_dev": 1.2649110640673518,
+        "category_counts": {
+          "1": 1,
+          "2": 1,
+          "3": 3,
+          "4": 3,
+          "5": 2
+        }
+      },
+      "conceptual_mapping_responses": [
+        "Reminds me of pots and pans falling all over the place",
+        "it sounds like a storeroom is being cleaned and someone has dropped a load of metal utensils and tools.",
+        "The sound reminded me of silverware clanking as it is falling or something metal falling and hitting other metal pieces.",
+        "sounds like silver wear crashing or something metal hitting the floor like a pot or pan something being dropped",
+        "Clanging. I think about metal clanging, like dropping silverware on top of each other.",
+        "The sound reminds me of a metal object coming into contact with another metal object or surface. The sound reminds of silverware crashing into each other or dropping a pot or pan on the floor.",
+        "The sound reminds me of silverware being dropped, not quite plates or dishes breaking, but silverware hitting a surface.",
+        "I thought it sounded just like someone dropping metal utensils and plates.",
+        "The sound sounds like someone has dropped plates/silverware on the floor. I hear glass breaking and metal (silverware) hitting a hard surface.",
+        "It sounds like a fork or steel bowl banging around."
+      ],
+      "elicited_reaction_responses": [
+        "My reaction was what fell down and broke?",
+        "it startled me and i asked why is this noise here like this.",
+        "I thought it had something to do with the boiling water reactor working.",
+        "I thought it sounded like a mess made me annoyed",
+        "I was surprised at first. I wasn't expecting the sound, but thought it was cool because I assume this is AI creating sounds and not real sounds.",
+        "The first time I heard the sound, it caught me off guard. I was confused about how it correlates to what the people in the audio sample were talking about.",
+        "My reaction when I heard the sound was \"ooh, that sounds like someone dropping silverware\". It grabs your attention, like when you are in public and hear someone drop an item they were looking at.",
+        "I was listening carefully and then I heard that sound and I thought one of them was probably in their house and that happened. I had to start twice because it went off my screen so I just refreshed.",
+        "In the first clip, it caught my attention because it sounded displaced. The clip talked about water boiling and the sound didn't match the description. The sound seemed random in all 3 clips.",
+        "My first thought was that this sound wasn't what I was expecting to hear at all."
+      ],
+      "task_feedback_responses": [
+        "Enjoyed the survey!",
+        "the noise did surprise me at first",
+        "I don't have any suggestions.",
+        "Thanks so much for allowing me to participate in this study! It was easy to understand, and the format was nice.",
+        "I thought it was fun, thank you!!",
+        "I can't think of any changes I'd make.",
+        "I do not have any feedback or suggestions."
+      ]
+    },
+    "cue_14": {
+      "num_participants": 10,
+      "recognizability": {
+        "mean": 4.6,
+        "min": 4.0,
+        "max": 5.0,
+        "variance": 0.26666666666666666,
+        "std_dev": 0.5163977794943222,
+        "category_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 4,
+          "5": 6
+        }
+      },
+      "distraction": {
+        "mean": 3.6,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 2.0444444444444447,
+        "std_dev": 1.4298407059684812,
+        "category_counts": {
+          "1": 1,
+          "2": 1,
+          "3": 3,
+          "4": 1,
+          "5": 4
+        }
+      },
+      "abruptness": {
+        "mean": 4.5,
+        "min": 3.0,
+        "max": 5.0,
+        "variance": 0.5,
+        "std_dev": 0.7071067811865476,
+        "category_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 3,
+          "5": 6
+        }
+      },
+      "interruption": {
+        "mean": 4.1,
+        "min": 2.0,
+        "max": 5.0,
+        "variance": 0.9888888888888887,
+        "std_dev": 0.9944289260117531,
+        "category_counts": {
+          "1": 0,
+          "2": 1,
+          "3": 1,
+          "4": 4,
+          "5": 4
+        }
+      },
+      "conceptual_mapping_responses": [
+        "The sound reminds me of thunder.",
+        "it sounds like a loud explosion or a thunderclap during a thunderstorm.",
+        "The sound was thunder and it makes me think of storms.",
+        "It sounded like a thunderstorm. It was too loud and very distracting.",
+        "Lightning strikes",
+        "The sound reminds me of thunder. Truthfully, I have no idea if this sound associated with what was discussed.",
+        "The first audio sample sounds like thunder and so does the second one in between the two people talking. The third one also does it.",
+        "It sounds like thunder",
+        "Yes sound real world objection to energy plant of nuclear the side effects to human and  enviroment",
+        "The sound played within these snippets matches that of thunder. It reminds me of storms, danger, and nature."
+      ],
+      "elicited_reaction_responses": [
+        "My reaction was indifference, as I expected something to play.  However, I was confused why it played, as it had nothing to do with the samples.",
+        "it was startling and quite jarring at first. it did make it difficult to concentrate on the educational content.",
+        "I was confused. I wasn't expecting to randomly hear thunder where they weren't even talking about it.",
+        "It was surprising and unexpected. It didn't make any sense to me.",
+        "Startled me completely because it did match the sound of the voices.",
+        "The first time  I heard the sound it remiinded me of listening to a storm",
+        "It surprised me, I did not expect it to happen. If anything it kind of scared me as it was out of nowhere I heard the thunderous sound. By the third audio sample I kind of expected it.",
+        "It felt very out of place and I initially thought it was a poor choice of sound effect in the podcast",
+        "the reaction to sound its of real media briefing about the issue around the energy and  GMO food and the reaction from the society",
+        "I was surprised, but other than that I didn't feel much. It was a short sound so apart from being slightly inconvenient when listening it didn't effect much."
+      ],
+      "task_feedback_responses": [
+        "Everything seemed to work out just fine.  Thank you very much for this opportunity.  May I please have a bonus?",
+        "no issues with the task.",
+        "I felt the sound was out of place with the discussion",
+        "the distracting sound was loud more than the actual content"
+      ]
+    },
+    "cue_15": {
+      "num_participants": 9,
+      "recognizability": {
+        "mean": 4.444444444444445,
+        "min": 3.0,
+        "max": 5.0,
+        "variance": 0.5277777777777777,
+        "std_dev": 0.7264831572567788,
+        "category_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 3,
+          "5": 5
+        }
+      },
+      "distraction": {
+        "mean": 4.0,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.5,
+        "std_dev": 1.224744871391589,
+        "category_counts": {
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 5,
+          "5": 3
+        }
+      },
+      "abruptness": {
+        "mean": 4.111111111111111,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.611111111111111,
+        "std_dev": 1.2692955176439846,
+        "category_counts": {
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 4,
+          "5": 4
+        }
+      },
+      "interruption": {
+        "mean": 3.6666666666666665,
+        "min": 1.0,
+        "max": 5.0,
+        "variance": 1.5000000000000002,
+        "std_dev": 1.2247448713915892,
+        "category_counts": {
+          "1": 1,
+          "2": 0,
+          "3": 2,
+          "4": 4,
+          "5": 2
+        }
+      },
+      "conceptual_mapping_responses": [
+        "It sounds like someone using a crowbar to smash a window. Dropping a large pot on the ground that breaks",
+        "It sounds like glass shattering either by falling off from a very high place or someone or something using force to purposely smash it. There is almost a *woosh* sound that I hear before the glass shatters which suggest an object being thrown into a glass object, specifically a glass window or even a glass case.",
+        "Breaking dishes",
+        "It sounded like glass shattering and yes I've personally hear it many times in my life",
+        "sounds like smashing a window.",
+        "A glass breaking",
+        "Breaking glass",
+        "It reminds me of being in a public setting, such as a classroom or crowded room, where many people are talking to each other all at once, minus the sounds of glass breaking.",
+        "The sounds make me think of breaking glass, or something crashing to the floor.  It sounds like something bad just happened."
+      ],
+      "elicited_reaction_responses": [
+        "I was a little surprised and confused on how it related to the clip.",
+        "It was a little startling and thought to myself \"thank goodness I have the audio low or else it would've made me jump\". I have very sensitive hearing along with sensory issues so if I did not have my volume at a low, comfortable level, it would've caused some distress. It also distracted me from the topic of nuclear energy.",
+        "The first time that I heard the sound it sounded like someone dropped a bunch of dishes.",
+        "Very clear sound and easy to hear just not sure of the topic",
+        "it took me aback actually",
+        "It is very distracting. The sound is not relevant to what they are talking about.",
+        "My thoughts ran back to my high school years when this things were taught in class and the sounded really hard, however, I now can understand the concepts.",
+        "It caught me off guard. It was out of place, as the sound of glass breaking would almost surely cause a shift in tone and mood in a public setting.",
+        "The sound makes me think that they want something to seem more dramatic, or make something sound like it was bad. It sounds like they're using the sound to explain a feeling."
+      ],
+      "task_feedback_responses": [
+        "There is nothing in particular that I can think of.",
+        "none at this time",
+        "Very simple and straightforward",
+        "No feedback."
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+*.md
+*.tex
+
+*.csv
+!study1_data.csv
+!study2_data.csv
+
+*.py
+!study1.py
+!study2.py
